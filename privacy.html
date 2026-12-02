@@ -29,7 +29,7 @@
 <main>
   <div class="glyph"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <h1>Politika privatnosti — Ukrštenica</h1>
-<p class="meta">Poslednja izmena: 25. novembar 2026.</p>
+<p class="meta">Poslednja izmena: 2. decembar 2026.</p>
 
 <p>Aplikaciju <strong>Ukrštenica</strong> — u Google Play prodavnici i u
 App Store-u navedenu kao <strong>„Ukrštene reči: Skandinavka"</strong>, paket
@@ -42,8 +42,8 @@ koje podatke aplikacija i sajt obrađuju i zašto.</p>
 
 <h2>Ukratko</h2>
 <ul>
-  <li><strong>Nalog nije obavezan.</strong> Sve radi bez registracije i bez
-    ličnih podataka. Prijava Google nalogom (na iPhone-u i iPad-u i Apple
+  <li><strong>Nalog nije obavezan.</strong> Sve radi bez registracije;
+    ne tražimo ime ni adresu e-pošte. Prijava Google nalogom (na iPhone-u i iPad-u i Apple
     nalogom) je opciona i služi samo da isti napredak i Premium imaš na
     više uređaja — vidi „Prijava Google nalogom" i „iPhone i iPad".</li>
   <li><strong>Ima reklama.</strong> Na Androidu, a na iPhone-u i iPad-u od
@@ -60,6 +60,10 @@ koje podatke aplikacija i sajt obrađuju i zašto.</p>
     iPad".</li>
   <li><strong>Sve ukrštenice se rešavaju lokalno</strong>, na tvom
     uređaju.</li>
+  <li><strong>Aplikacija šalje tehničke podatke o igri</strong> — koje
+    ukrštenice se rešavaju, prijave grešaka, padove — uz oznaku uređaja, ali
+    bez imena i adrese e-pošte. Vidi „Podaci koje aplikacija šalje" i „Gde
+    podaci idu".</li>
   <li><strong>Napredak može da se kopira</strong>, ali samo na mesto koje
     ti izabereš — vidi „Kopija napretka".</li>
   <li><strong>Prijatelji su opcioni.</strong> Ako se takmičiš sa prijateljima
@@ -70,13 +74,24 @@ koje podatke aplikacija i sajt obrađuju i zašto.</p>
 </ul>
 
 <h2>Podaci koje aplikacija šalje</h2>
-<p>Radi poboljšanja igre, aplikacija šalje <strong>anonimnu tehničku
-telemetriju</strong> na naš server; reklamni sloj uz to koristi
-<strong>reklamni ID</strong> uređaja, koji obrađuje Google, ne mi:</p>
+<p>Radi poboljšanja igre, aplikacija šifrovano (HTTPS) šalje na naš server
+<strong>tehničke podatke o igri</strong> (telemetriju). U njima nema imena ni
+adrese e-pošte, ali ima oznaka uređaja, pa ih ne zovemo anonimnim: to su
+lični podaci pod pseudonimom. Bez interneta čekaju na telefonu i šalju se
+kasnije. Reklamni sloj uz to koristi <strong>reklamni ID</strong> uređaja,
+koji obrađuje Google, ne mi:</p>
 <div class="tabela"><table>
   <tr><th>Podatak</th><th>Primer</th><th>Svrha</th></tr>
-  <tr><td>Nasumični identifikator instalacije</td><td><code>a3f9…</code></td>
-      <td>razlikovanje uređaja bez otkrivanja identiteta</td></tr>
+  <tr><td>Identifikator uređaja</td><td>na Androidu Android ID, broj koji
+      sistem daje aplikaciji i koji ostaje isti i posle ponovne instalacije;
+      na iPhone-u i iPad-u isti nasumični broj kao identifikator
+      instalacije</td>
+      <td>razlikovanje uređaja bez otkrivanja ko si; na Androidu vraćanje
+      rešenih ukrštenica posle ponovne instalacije; nagrada za prijavu (vidi
+      „Prijave grešaka i nagrada")</td></tr>
+  <tr><td>Nasumični identifikator instalacije</td><td><code>a3f9…</code>, nov
+      pri svakoj instalaciji</td>
+      <td>razlikovanje instalacija</td></tr>
   <tr><td>Verzija aplikacije</td><td><code>0.8.13</code></td>
       <td>praćenje grešaka po verziji</td></tr>
   <tr><td>Vrsta uređaja i verzija sistema</td><td>„Samsung SM-A515F /
@@ -87,14 +102,19 @@ telemetriju</strong> na naš server; reklamni sloj uz to koristi
       <td>koje ukrštenice rade, koje su preteške</td></tr>
   <tr><td>Vreme rešavanja</td><td><code>6:29</code></td>
       <td>kalibracija težine</td></tr>
+  <tr><td>Odakle je instalacija stigla (samo Android)</td><td>kako to javi
+      Google Play: „Google Play", link sa ukrstenereci.rs ili poziv
+      prijatelja, uz dan instalacije</td>
+      <td>da znamo kako igrači nalaze aplikaciju</td></tr>
   <tr><td>Razlog kad reklama ne stigne</td><td>kod ili tekst greške i
       trajanje učitavanja; na Androidu i da li je na telefonu uključen
       privatni DNS („isključen", „automatski", „upisan") — bez imena DNS
       servera</td>
       <td>da razlikujemo kvar u aplikaciji od telefona na kome reklame
       ne stižu</td></tr>
-  <tr><td>Prijave grešaka</td><td>tekst koji sam uneseš</td>
-      <td>ispravka pogrešnih opisa</td></tr>
+  <tr><td>Prijave grešaka</td><td>tekst koji sam uneseš, uz reč, opis i
+      ukrštenicu</td>
+      <td>ispravka pogrešnih opisa (vidi „Prijave grešaka i nagrada")</td></tr>
   <tr><td>Izveštaj o padu aplikacije</td><td>naziv greške i mesto u kodu
       gde je nastala</td>
       <td>popravka padova; šalje se sa sledećim pokretanjem, bez ličnih
@@ -105,11 +125,34 @@ telemetriju</strong> na naš server; reklamni sloj uz to koristi
       <code>K7M2</code>, 29 bodova ove nedelje</td>
       <td>nedeljna tabela prijatelja i poziv (vidi „Prijatelji i poziv")</td></tr>
 </table></div>
-<p>Identifikator instalacije je nasumičan broj koji se ne može povezati sa
-tobom, tvojim Google nalogom, ni sa drugim aplikacijama. Telemetrija se ne
-vezuje za nalog ni kad si prijavljen. Ne prikupljamo lokaciju, kontakte,
-IMEI, niti bilo šta izvan tabele iznad i odeljaka „Prijava Google
-nalogom" i „Prijatelji i poziv".</p>
+<p>Nijedan od ova dva identifikatora ne nosi tvoje ime i nije vezan za tvoj
+Google nalog; telemetrija se ne vezuje za nalog ni kad si prijavljen. Slanje
+ne može da se isključi u aplikaciji; prestaje kad je deinstaliraš. Ne
+prikupljamo lokaciju, kontakte, IMEI, niti bilo šta izvan tabele iznad i
+odeljaka „Prijave grešaka i nagrada", „Prijava Google nalogom" i „Prijatelji
+i poziv".</p>
+
+<h2 id="prijave">Prijave grešaka i nagrada</h2>
+<p>Pogrešan opis prijavljuješ u samoj ukrštenici. Prijava nosi tekst koji
+upišeš (ako ga upišeš), ukrštenicu, polje sa reči i opisom, vreme,
+identifikator uređaja i instalacije, vrstu uređaja i verziju aplikacije. Bez
+interneta čeka na telefonu. U prijavu ne upisuj lične podatke — nisu nam
+potrebni.</p>
+<p>Svaku prijavu pogledamo. Ako je greška prava, ispravimo opis, a telefon sa
+kog je prijava stigla dobija dane bez reklama (danas 2, najviše tri nagrade
+mesečno). Za to na serveru čuvamo:</p>
+<ul>
+  <li><strong>uz svaku pregledanu prijavu:</strong> ishod („ispravljeno" ili
+    „nije greška"), kratko obrazloženje, stari i novi opis, datum i, ako je
+    bilo nagrade, do kada traje „bez reklama";</li>
+  <li><strong>uz tvoj telefon:</strong> ne sam identifikator uređaja, nego
+    samo njegov otisak (SHA-256), datum do kog traje „bez reklama" i broj
+    nagrada u tekućem i prethodnom mesecu.</li>
+</ul>
+<p>Da bi ti pokazala ishod (Opcije → Moje prijave), aplikacija pri pokretanju
+i povratku pita naš server za stanje tvojih prijava: šalje identifikator
+uređaja i ukrštenicu, polje i vreme poslednjih prijava (najviše 50). Ako
+nikad nisi prijavio grešku, ne pita.</p>
 
 <h2>Prijava Google nalogom</h2>
 <p>Prijava je <strong>opciona</strong> i uvodi se postepeno: ovaj odeljak
@@ -201,8 +244,12 @@ privatnosti</a>; kako Google koristi podatke iz aplikacija partnera piše na
 Mi tim podacima ne pristupamo i ne spajamo ih sa telemetrijom.</p>
 <ul>
   <li><strong>U Evropskom ekonomskom prostoru, Velikoj Britaniji i
-    Švajcarskoj</strong> reklame se prikazuju tek posle pristanka datog
-    kroz Googleovu poruku; bez pristanka se tamo ne prikazuju.</li>
+    Švajcarskoj</strong> aplikacija pre prve reklame prikaže Googleovu
+    poruku o pristanku. Reklame se traže tek pošto u njoj nešto izabereš, i
+    to bilo šta; prema tvom izboru Google prikazuje prilagođene ili
+    neprilagođene reklame. Izbor iz te poruke za sada ne može da se promeni
+    u samoj aplikaciji; reklamni ID možeš da obrišeš (Android) ili da
+    zabraniš praćenje (iPhone i iPad), kako piše ispod.</li>
   <li><strong>Reklamni ID možeš da resetuješ ili obrišeš</strong> u
     sistemskim podešavanjima Androida (Podešavanja → Privatnost →
     Oglasi); aplikacija radi i bez njega.</li>
@@ -230,7 +277,7 @@ otkrivanje slova.</p>
     njoj „Vrati kupovinu" vraća Premium na novom telefonu sa istim Google
     Play nalogom. Ako si prijavljen, potvrdu proveravamo kod Google Play-a i
     čuvamo uz nalog (vidi „Prijava Google nalogom").</li>
-  <li><strong>U telemetriju idu samo anonimni događaji</strong>: da je
+  <li><strong>U telemetriju idu samo događaji</strong>: da je
     ponuda viđena, da je kupovina pokrenuta i kako se završila (kupljeno,
     otkazano, greška) — bez iznosa, bez oznake kupovine i bez ikakvih
     podataka o plaćanju.</li>
@@ -278,12 +325,32 @@ Android, uz ove razlike:</p>
     aplikacije i zemlja prodavnice.</li>
 </ul>
 
-<h2>Gde podaci idu</h2>
-<p>Telemetrija se šalje šifrovano (HTTPS) na naš privatni server i vidi je
-isključivo razvojni tim. Ne prodaje se i ne koristi za oglašavanje. Jedini
-podaci koji idu trećoj strani su oni koje reklamni SDK šalje Googleu,
-opisani u odeljku „Reklame", i plaćanje za Premium, koje u celini obrađuje
-Google Play.</p>
+<h2 id="gde">Gde podaci idu</h2>
+<p>Telemetrija i prijave grešaka šalju se šifrovano (HTTPS) na naš server u
+Evropskoj uniji (Google Cloud, Belgija). Starije verzije aplikacije — Android
+pre 0.8.87 i iPhone i iPad zaključno sa 0.8.99 — šalju iste podatke na naš
+raniji server, Google Apps Script, koji ih upisuje u tabelu na Google nalogu
+razvojnog tima; prijave odatle prebacujemo na novi server.</p>
+<p>Te podatke ne prodajemo i ne koristimo za oglašavanje. Osim razvojnog tima,
+obrađuju ih:</p>
+<ul>
+  <li><strong>Google Cloud</strong> (Google) — naš server i baza u Belgiji, i
+    raniji server (Google Apps Script) za starije verzije;</li>
+  <li><strong>GitHub</strong> (Microsoft, SAD) — svakog dana kopiju događaja
+    i prijava grešaka prebacujemo u naš privatni (nejavni) repozitorijum na
+    GitHub-u, gde je obrađujemo;</li>
+  <li><strong>Anthropic</strong> (SAD) — tu kopiju čitaju radne sesije
+    Claude-a, Anthropicovog AI asistenta, sa kojim pregledamo prijave
+    grešaka, tražimo preteške ukrštenice i pravimo izveštaje o igri.</li>
+</ul>
+<p>Za sopstvene svrhe podatke dobijaju samo Google, za reklame (odeljak
+„Reklame"), i Google Play, odnosno Apple, za plaćanje Premiuma.</p>
+<p><strong>Prenos van Evrope.</strong> Google, Apple, GitHub i Anthropic mogu
+podatke da obrađuju i van Evrope, posebno u SAD. Google se, prema sopstvenim
+navodima, oslanja na sertifikat po okviru Data Privacy Framework ili na
+standardne ugovorne klauzule. Za Apple, GitHub i Anthropic važe garancije
+koje oni sami navode u svojim pravilima o privatnosti i ugovorima (na primer
+Data Privacy Framework ili standardne ugovorne klauzule).</p>
 
 <h2>Kopija napretka</h2>
 <p>Bez prijave napredak napušta uređaj <strong>samo na tvoj zahtev i samo
@@ -305,6 +372,16 @@ nas:</p>
 ni lokacije, jer ih aplikacija ni nema. Ako se prijaviš Google nalogom,
 napredak se čuva i uz nalog, kako piše u odeljku „Prijava Google
 nalogom".</p>
+<p>Nezavisno od kopija, rešene ukrštenice stižu nam kao događaji telemetrije
+(tabela gore). Zato na Androidu aplikacija posle ponovne instalacije od
+servera, po identifikatoru uređaja, dobija spisak rešenih ukrštenica i vraća
+ih; upisana slova u započetim se tako ne vraćaju.</p>
+
+<h2>Nove ukrštenice i ispravke</h2>
+<p>Aplikacija nove ukrštenice i ispravljene opise preuzima sa sajta
+ukrstenereci.rs i bez ažuriranja. Uz taj zahtev ne šalje nikakav
+identifikator — server vidi samo ono što vidi pri svakom otvaranju strane,
+kao što je IP adresa.</p>
 
 <h2>Obaveštenja</h2>
 <p>Podsetnik za dnevnu ukrštenicu je <strong>lokalno</strong> obaveštenje —
@@ -312,17 +389,29 @@ zakazuje ga tvoj telefon, ne server. Može se isključiti u Podešavanjima
 aplikacije ili u sistemskim podešavanjima obaveštenja.</p>
 
 <h2>Deca</h2>
-<p>Aplikacija i sajt su namenjeni opštoj publici. Bez prijave ne prikupljaju
-lične podatke ni od koga, uključujući decu.</p>
+<p>Aplikacija i sajt su namenjeni opštoj publici. Ne traže ime, adresu
+e-pošte ni uzrast (osim pri opcionoj prijavi nalogom), i ne obrađujemo
+svesno lične podatke dece.</p>
 
-<h2>Brisanje podataka</h2>
-<p>Deinstalacijom aplikacije prestaje svako slanje. Ako želiš da se obrišu
-i ranije poslati anonimni događaji tvoje instalacije, javi se na adresu
-ispod sa identifikatorom instalacije (Podešavanja → O aplikaciji). Nalog
-(ako si se prijavio, Google ili Apple nalogom) brišeš sam, kako piše u
-odeljku „Prijava Google nalogom", ili nam piši na adresu ispod. Za podatke koje obrađuje Google
-(reklame) važe Googleovi postupci brisanja, na koje ne utičemo; reklamni ID
-brišeš u podešavanjima uređaja.</p>
+<h2>Čuvanje i brisanje podataka</h2>
+<p>Deinstalacijom aplikacije prestaje svako slanje. Rok posle kog se
+telemetrija i prijave grešaka same brišu za sada nismo odredili: čuvamo ih
+dok nam služe za poboljšanje igre, a brišemo ih na tvoj zahtev, poslat na
+adresu ispod. Pošto ne znamo ko si, uz zahtev nam treba nešto po čemu ćemo
+naći tvoje podatke:</p>
+<ul>
+  <li>ako si prijavio bar jednu grešku: reč i datum jedne prijave (Opcije →
+    Moje prijave) i model telefona;</li>
+  <li>ako koristiš Prijatelje: tvoj kod sa ekrana Prijatelji — tada brišemo
+    i profil, kod i prijateljstva;</li>
+  <li>ako nemaš ni prijavu ni kod: model telefona i otprilike od kada do kada
+    si igrao. Tada ne možemo uvek pouzdano da izdvojimo samo tvoje podatke,
+    pa ti javimo šta smo našli.</li>
+</ul>
+<p>Nalog (ako si se prijavio, Google ili Apple nalogom) brišeš sam, kako piše
+u odeljku „Prijava Google nalogom", ili nam piši na adresu ispod. Za podatke
+koje obrađuje Google (reklame) važe Googleovi postupci brisanja, na koje ne
+utičemo; reklamni ID brišeš u podešavanjima uređaja.</p>
 
 <h2>Sajt ukrstenereci.rs</h2>
 <p>Iste ukrštenice mogu da se rešavaju i u pregledaču, na
@@ -359,11 +448,26 @@ svake strane.</p>
 <p class="en">Privacy summary in English: Ukrštenica (listed on Google Play
 as "Ukrštene reči: Skandinavka", package com.appadox.ukrstenica) and the
 website ukrstenereci.rs are a Serbian crossword game by Zigic Digital
-(Wallisellen, Switzerland). No account is required. The app sends anonymous
-technical telemetry only (random install id, app version, gameplay events,
-solve times, user-submitted error reports) over HTTPS to a private
-endpoint, used solely to improve the game; nothing is sold, and telemetry
-is never linked to an account. Optional Google sign-in (rolled out
+(Wallisellen, Switzerland). No account is required. The app sends
+pseudonymous technical telemetry over HTTPS to our server in the EU (Google
+Cloud, Belgium; app versions before 0.8.87 on Android and up to 0.8.99 on
+iOS send it to our earlier Google Apps Script endpoint): a device identifier
+(Android ID on Android, which survives reinstalls and is used to restore
+solved puzzles after a reinstall; a random install id on iOS), a random
+install id, app version, device model and OS version, gameplay events,
+solve times, the install source reported by Google Play, ad-load failure
+reasons, crash reports and user-submitted error reports. It contains no
+name or email address and is never linked to an account. A daily copy of
+events and error reports is kept in our private GitHub repository (GitHub /
+Microsoft, USA) and read by sessions of Claude, Anthropic's AI assistant
+(USA), to review reports and improve the puzzles; transfers to the USA rely
+on the safeguards these providers state (e.g. the Data Privacy Framework or
+standard contractual clauses). Nothing is sold or used for advertising.
+Confirmed error reports earn the reporting device ad-free days (currently 2,
+at most three rewards a month); for this the server stores each report's
+outcome, a SHA-256 hash of the device identifier, the ad-free end date and
+a monthly count. New puzzles and corrected clues are downloaded from
+ukrstenereci.rs without any identifier. Optional Google sign-in (rolled out
 gradually): Google sends us your account ID, email address, name and
 profile picture; we store only the account ID and email address, together
 with your game progress and, if you own Premium, the purchase confirmation
@@ -380,14 +484,20 @@ The AdMob SDK processes the device advertising ID, IP address, device
 information and ad-interaction data under
 <a href="https://policies.google.com/privacy">Google's privacy policy</a>;
 we neither access nor combine that data with our telemetry. In the EEA, the
-UK and Switzerland ads require consent given through Google's message.
+UK and Switzerland the app shows Google's consent message first; ads are
+requested only after it has been answered, and Google serves personalised
+or non-personalised ads according to that answer.
 Premium is an optional one-time in-app purchase (all maps unlocked, no
 ads, unlimited letter reveals) processed entirely by Google Play: we never
 receive card or payment details, only Google's confirmation that Premium
-is owned on your Google account; telemetry records only anonymous
+is owned on your Google account; telemetry records only
 offer/purchase-outcome events without amounts or purchase tokens. Refunds
-follow Google Play's refund policy. Uninstalling stops all collection;
-deletion requests: drazenzigic@gmail.com. On the website, puzzle progress
+follow Google Play's refund policy. Uninstalling stops all collection.
+There is no automatic deletion period yet: telemetry and error reports are
+kept while they help improve the game and deleted on request
+(drazenzigic@gmail.com; include the word and date of one of your reports,
+your Friends code, or your phone model and when you played, since we do not
+know who you are). On the website, puzzle progress
 stays in your browser unless you sign in, and visits are measured with
 PostHog (EU) in cookieless mode — no cookies or browser storage, a daily
 anonymous hash instead of an identifier, IP addresses not stored. Google
