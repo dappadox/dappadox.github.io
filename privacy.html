@@ -29,7 +29,7 @@
 <main>
   <div class="glyph"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <h1>Politika privatnosti — Ukrštenica</h1>
-<p class="meta">Poslednja izmena: 3. decembar 2026.</p>
+<p class="meta">Poslednja izmena: 4. decembar 2026.</p>
 
 <p>Aplikaciju <strong>Ukrštenica</strong> — u Google Play prodavnici i u
 App Store-u navedenu kao <strong>„Ukrštene reči: Skandinavka"</strong>, paket
@@ -248,11 +248,13 @@ Mi tim podacima ne pristupamo i ne spajamo ih sa telemetrijom.</p>
 <ul>
   <li><strong>U Evropskom ekonomskom prostoru, Velikoj Britaniji i
     Švajcarskoj</strong> aplikacija pre prve reklame prikaže Googleovu
-    poruku o pristanku. Reklame se traže tek pošto u njoj nešto izabereš, i
-    to bilo šta; prema tvom izboru Google prikazuje prilagođene ili
-    neprilagođene reklame. Izbor iz te poruke za sada ne može da se promeni
-    u samoj aplikaciji; reklamni ID možeš da obrišeš (Android) ili da
-    zabraniš praćenje (iPhone i iPad), kako piše ispod.</li>
+    poruku o pristanku, u kojoj možeš da pristaneš ili da odbiješ. Reklame
+    se traže tek pošto u njoj nešto izabereš, i to bilo šta; prema tvom
+    izboru Google prikazuje prilagođene ili neprilagođene reklame. Izbor
+    menjaš kad hoćeš u Opcije → Ostalo → „Pristanak za reklame" (od verzije
+    0.9.0; red se vidi tamo gde ga Google traži). Uz to reklamni ID možeš da
+    obrišeš (Android) ili da zabraniš praćenje (iPhone i iPad), kako piše
+    ispod.</li>
   <li><strong>Reklamni ID možeš da resetuješ ili obrišeš</strong> u
     sistemskim podešavanjima Androida (Podešavanja → Privatnost →
     Oglasi); aplikacija radi i bez njega.</li>
@@ -401,9 +403,22 @@ e-pošte ni uzrast (osim pri opcionoj prijavi nalogom), i ne obrađujemo
 svesno lične podatke dece.</p>
 
 <h2>Čuvanje i brisanje podataka</h2>
-<p>Deinstalacijom aplikacije prestaje svako slanje. Rok posle kog se
-telemetrija i prijave grešaka same brišu za sada nismo odredili: čuvamo ih
-dok nam služe za poboljšanje igre, a brišemo ih na tvoj zahtev, poslat na
+<p>Deinstalacijom aplikacije prestaje svako slanje. Koliko šta čuvamo:</p>
+<ul>
+  <li><strong>Telemetrija, prijave grešaka i izveštaji o padu:</strong> rok
+    posle kog se sami brišu još nismo odredili. Merilo je svrha: čuvamo ih
+    dok nam služe da ispravljamo opise i greške, merimo težinu ukrštenica i
+    poredimo verzije aplikacije, i brišemo ih na tvoj zahtev.</li>
+  <li><strong>Nagrade za prijave:</strong> broj nagrada samo za tekući i
+    prethodni mesec; ishod pregledane prijave dok postoji i sama prijava.</li>
+  <li><strong>Nalog:</strong> dok ga ne obrišeš; brisanje je odmah.</li>
+  <li><strong>Prijatelji:</strong> bodovi za poslednjih osam nedelja; profil
+    dok ga ne obrišeš ili ne zatražiš brisanje.</li>
+  <li><strong>Na tvom uređaju</strong> podaci ostaju dok ne obrišeš
+    aplikaciju.</li>
+  <li>Za podatke koje Google i Apple obrađuju za sebe važe njihovi rokovi.</li>
+</ul>
+<p>Brisanje i ostala prava (odeljak „Pravni osnov i tvoja prava") tražiš na
 adresu ispod. Pošto ne znamo ko si, uz zahtev nam treba nešto po čemu ćemo
 naći tvoje podatke:</p>
 <ul>
@@ -448,6 +463,74 @@ Podatke obrađuje Google prema
 Ako ne prihvatiš, Google Analytics se uopšte ne učitava i sajt radi isto.
 Odgovor se pamti u tvom pregledaču, a menjaš ga linkom „Kolačići" na dnu
 svake strane.</p>
+
+<h2 id="gdpr">Pravni osnov i tvoja prava (GDPR i švajcarski zakon)</h2>
+<p>Rukovalac podacima je Zigic Digital iz Švajcarske (adresa na vrhu). Važi
+švajcarski Zakon o zaštiti podataka (DSG), a za igrače u Evropskoj uniji i
+Evropskom ekonomskom prostoru i Opšta uredba o zaštiti podataka (GDPR), u
+Velikoj Britaniji UK GDPR. Šta obrađujemo, zašto, kome ide i koliko dugo,
+piše u odeljcima iznad; ovde je ono što GDPR traži dodatno.</p>
+<h3>Pravni osnov (čl. 6 st. 1 GDPR)</h3>
+<ul>
+  <li><strong>Pristanak (tačka a):</strong> prilagođene reklame i čuvanje i
+    čitanje podataka na uređaju za reklame, ako pristaneš u Googleovoj
+    poruci (odeljak „Reklame"); na iPhone-u i iPad-u uz to Appleovo
+    „Dozvoli praćenje"; Google Analytics na sajtu, ako prihvatiš kolačiće.
+    Pristanak povlačiš kad hoćeš, za ubuduće: u aplikaciji (Opcije → Ostalo
+    → „Pristanak za reklame"), u podešavanjima praćenja na iPhone-u i
+    iPad-u i linkom „Kolačići" na sajtu.</li>
+  <li><strong>Ugovor (tačka b):</strong> nalog i isti napredak na više
+    uređaja, Prijatelji i nedeljna tabela, Premium (provera kupovine ili
+    pretplate kod Google Play-a ili Apple-a) i nagrade za prijave i
+    pozive.</li>
+  <li><strong>Legitimni interes (tačka f):</strong> telemetrija, prijave
+    grešaka i izveštaji o padu — i njihova kopija na GitHub-u koju
+    pregledamo uz Claude-a — da bismo ispravljali opise i greške i
+    podešavali težinu; vraćanje rešenih ukrštenica posle ponovne instalacije
+    na Androidu; merenje poseta sajta bez kolačića (PostHog); neprilagođene
+    reklame, kojima se plaća besplatna igra. Naš interes je ispravna,
+    bezbedna i besplatna igra; za to nam ne treba tvoje ime, a te podatke ne
+    vezujemo za nalog.</li>
+  <li><strong>Zakonska obaveza (tačka c):</strong> kad podatke moramo da
+    damo organima vlasti.</li>
+</ul>
+<p>Podatke nisi dužan da nam daš, ni po zakonu ni po ugovoru. Bez naloga
+aplikacija radi u celosti, a bez pristanka vidiš neprilagođene
+reklame.</p>
+<h3>Tvoja prava (čl. 15–21 GDPR)</h3>
+<p>Imaš pravo na pristup podacima (čl. 15), ispravku (čl. 16), brisanje
+(čl. 17), ograničenje obrade (čl. 18) i prenosivost (čl. 20), i da
+pristanak povučeš kad hoćeš (čl. 7 st. 3).</p>
+<p><strong>Pravo na prigovor (čl. 21):</strong> obradi na osnovu
+legitimnog interesa možeš da se usprotiviš kad hoćeš, iz razloga koji se
+tiču tvoje posebne situacije; tada je prekidamo, osim ako dokažemo jače
+opravdane razloge. Slanje telemetrije ne može da se isključi u aplikaciji:
+prestaje deinstalacijom, a već poslato brišemo na zahtev.</p>
+<p>Zahtev šalješ na adresu ispod; šta nam treba da nađemo tvoje podatke
+piše u odeljku „Čuvanje i brisanje podataka". Odgovaramo u roku od mesec
+dana. Odluke koje imaju pravno dejstvo na tebe ili te na sličan način
+značajno pogađaju ne donosimo isključivo automatski (čl. 22).</p>
+<h3>Žalba nadzornom organu</h3>
+<p>Možeš da se žališ organu za zaštitu podataka, naročito u državi u kojoj
+živiš ili radiš. Organe u EU i EEP navodi
+<a href="https://www.edpb.europa.eu/about-edpb/about-edpb/members_en">Evropski
+odbor za zaštitu podataka</a>; u Velikoj Britaniji je to
+<a href="https://ico.org.uk">Information Commissioner's Office (ICO)</a>, a u
+Švajcarskoj <a href="https://www.edoeb.admin.ch">Savezni poverenik za
+zaštitu podataka i javnost (EDÖB)</a>.</p>
+<h3>Prenos van EU</h3>
+<p>Naš server i baza su u Belgiji (EU). Rukovalac je u Švajcarskoj, za koju
+je Evropska komisija utvrdila primeren nivo zaštite podataka. Za prenos u
+SAD Google, Apple, GitHub (Microsoft) i Anthropic se oslanjaju na Data
+Privacy Framework, ako su po njemu sertifikovani, a inače na standardne
+ugovorne klauzule Evropske komisije (čl. 46 st. 2 tačka c GDPR), odnosno
+odgovarajuće ugovore po pravu Velike Britanije; više u odeljku „Gde podaci
+idu".</p>
+<!-- PREDSTAVNIK_EU (GDPR čl. 27; UK GDPR čl. 27): NIJE UPISAN — vlasnik
+     odlučuje („B za sada", koordinator 4.12; pragovi u docs/nemacki/VODIC.md
+     §7). Kad se izabere, OVDE jedan pasus: <h3>Predstavnik u EU</h3><p>Naš
+     predstavnik po čl. 27 GDPR: … (ime, adresa, e-pošta).</p> — i po
+     potrebi isti za UK. Isto mesto kao VERTRETER_EU u web_de/datenschutz.html. -->
 
 <h2>Kontakt</h2>
 <p>Pitanja o privatnosti: <a href="mailto:drazenzigic@gmail.com">drazenzigic@gmail.com</a></p>
@@ -504,8 +587,9 @@ the subscription is active; telemetry records only offer, purchase-outcome
 and subscription-state events (plan, trial, cancellation, expiry) without
 amounts or purchase tokens. Refunds
 follow Google Play's refund policy. Uninstalling stops all collection.
-There is no automatic deletion period yet: telemetry and error reports are
-kept while they help improve the game and deleted on request
+There is no automatic deletion period yet: telemetry, error reports and
+crash reports are kept while they help us fix clues and bugs, calibrate
+difficulty and compare app versions, and deleted on request
 (drazenzigic@gmail.com; include the word and date of one of your reports,
 your Friends code, or your phone model and when you played, since we do not
 know who you are). On the website, puzzle progress
@@ -515,7 +599,29 @@ anonymous hash instead of an identifier, IP addresses not stored. Google
 Analytics (with cookies) is loaded only if you accept it in the consent
 prompt on the site; if you decline, it is not loaded at all. Your choice is
 stored in your browser and can be changed via the "Kolačići" link at the
-bottom of every page.</p>
+bottom of every page. In the app (from version 0.9.0, where Google requires
+it) the ad consent can be changed at any time under Opcije → Ostalo →
+"Pristanak za reklame".
+GDPR (EU/EEA; UK GDPR in the UK; Swiss FADP): the controller is Zigic
+Digital, Switzerland. Legal bases (Art. 6(1)): consent for personalised ads,
+on-device storage for ads, Apple's tracking permission and Google Analytics
+(withdraw at any time as described above); contract for the account,
+device sync, Friends, Premium and rewards; legitimate interests for
+telemetry, error and crash reports (including the GitHub copy reviewed with
+Claude), restoring solved puzzles on Android, cookieless website analytics
+and non-personalised ads (a working, secure, free game; data not linked to
+an account); legal obligation where authorities require it. You have the
+rights of access, rectification, erasure, restriction, portability and to
+withdraw consent, and the right to object to processing based on
+legitimate interests (Art. 21); telemetry cannot be switched off in the app
+— it stops on uninstall, and data already sent is deleted on request. We
+reply within one month and make no decisions based solely on automated
+processing (Art. 22). You may lodge a complaint with a supervisory
+authority, in particular where you live or work (EU/EEA authorities are
+listed by the EDPB; UK: ICO; Switzerland: FDPIC). Our server is in Belgium;
+Switzerland has an EU adequacy decision; transfers to the USA rely on the
+Data Privacy Framework where certified, otherwise on the EU standard
+contractual clauses (Art. 46(2)(c)) or UK equivalents.</p>
 
 <p class="meta">© 2026 Zigic Digital, Wallisellen · UID CHE-349.202.291</p>
 </main>
