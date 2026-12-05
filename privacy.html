@@ -29,7 +29,7 @@
 <main>
   <div class="glyph"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <h1>Politika privatnosti — Ukrštenica</h1>
-<p class="meta">Poslednja izmena: 4. decembar 2026.</p>
+<p class="meta">Poslednja izmena: 5. decembar 2026.</p>
 
 <p>Aplikaciju <strong>Ukrštenica</strong> — u Google Play prodavnici i u
 App Store-u navedenu kao <strong>„Ukrštene reči: Skandinavka"</strong>, paket
@@ -403,17 +403,33 @@ e-pošte ni uzrast (osim pri opcionoj prijavi nalogom), i ne obrađujemo
 svesno lične podatke dece.</p>
 
 <h2>Čuvanje i brisanje podataka</h2>
-<p>Deinstalacijom aplikacije prestaje svako slanje. Koliko šta čuvamo:</p>
+<p>Deinstalacijom aplikacije prestaje svako slanje. Koliko šta čuvamo
+(brisanje po rokovima radi se jednom mesečno, samo od sebe):</p>
 <ul>
-  <li><strong>Telemetrija, prijave grešaka i izveštaji o padu:</strong> rok
-    posle kog se sami brišu još nismo odredili. Merilo je svrha: čuvamo ih
-    dok nam služe da ispravljamo opise i greške, merimo težinu ukrštenica i
-    poredimo verzije aplikacije, i brišemo ih na tvoj zahtev.</li>
+  <li><strong>Telemetrija i izveštaji o padu:</strong> 13 meseci od prijema,
+    pa se brišu. Ostaju samo zbirni brojevi bez identifikatora uređaja (na
+    primer koliko je puta neka ukrštenica rešena). Na tvoj zahtev brišemo ih
+    i ranije.</li>
+  <li><strong>Prijave grešaka:</strong> tekst prijave, ukrštenicu i polje
+    čuvamo dok je ta ukrštenica u igri; identifikatore uređaja i
+    instalacije i vrstu uređaja iz prijave brišemo posle 13 meseci.</li>
   <li><strong>Nagrade za prijave:</strong> broj nagrada samo za tekući i
-    prethodni mesec; ishod pregledane prijave dok postoji i sama prijava.</li>
+    prethodni mesec; otisak identifikatora uređaja sa datumom „bez reklama"
+    13 meseci posle isteka nagrade; ishod pregledane prijave dok postoji i
+    sama prijava.</li>
   <li><strong>Nalog:</strong> dok ga ne obrišeš; brisanje je odmah.</li>
   <li><strong>Prijatelji:</strong> bodovi za poslednjih osam nedelja; profil
-    dok ga ne obrišeš ili ne zatražiš brisanje.</li>
+    dok ga ne obrišeš ili ne zatražiš brisanje. Nedeljna lista svih igrača
+    (samo ako si se u nju uključio: nadimak, kod i bodovi te nedelje) čuva se
+    13 meseci.</li>
+  <li><strong>Zapisi rada servera</strong> (Google Cloud; uz svaki zahtev i
+    IP adresa): 30 dana.</li>
+  <li><strong>Radne kopije</strong> telemetrije i prijava grešaka (odeljak
+    „Gde podaci idu"; svaka nosi podatke iz najviše 13 prethodnih meseci):
+    dnevna kopija u našem skladištu u Google Cloud-u u Belgiji 90 dana,
+    mesečna 13 meseci, a kopija za obradu na GitHub-u 3 dana. Kopije iz vremena pre 4. decembra 2026 stoje u našem privatnom
+    repozitorijumu na GitHub-u; brišemo ih najkasnije do septembra 2027, a
+    na zahtev i ranije.</li>
   <li><strong>Na tvom uređaju</strong> podaci ostaju dok ne obrišeš
     aplikaciju.</li>
   <li>Za podatke koje Google i Apple obrađuju za sebe važe njihovi rokovi.</li>
@@ -587,9 +603,19 @@ the subscription is active; telemetry records only offer, purchase-outcome
 and subscription-state events (plan, trial, cancellation, expiry) without
 amounts or purchase tokens. Refunds
 follow Google Play's refund policy. Uninstalling stops all collection.
-There is no automatic deletion period yet: telemetry, error reports and
-crash reports are kept while they help us fix clues and bugs, calibrate
-difficulty and compare app versions, and deleted on request
+Retention (deleted automatically once a month): telemetry and crash
+reports 13 months, after which only aggregate counts without device
+identifiers remain; error reports keep their text while the puzzle is in
+the game, but device and install identifiers and the device model are
+removed after 13 months; reward records (hashed device identifier) 13
+months after the reward ends; the weekly all-players list 13 months;
+server logs (including IP addresses) 30 days; the account until you delete
+it (immediately); working copies of telemetry and error reports (each
+holding at most the previous 13 months) 90 days (daily copy in our Google
+Cloud storage in Belgium), 13 months (monthly copy) and 3 days (processing
+copy on GitHub), and copies from before
+4 December 2026 in our private GitHub repository are deleted by September
+2027 at the latest. Everything is also deleted earlier on request
 (drazenzigic@gmail.com; include the word and date of one of your reports,
 your Friends code, or your phone model and when you played, since we do not
 know who you are). On the website, puzzle progress
