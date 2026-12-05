@@ -54,8 +54,8 @@ koje podatke aplikacija i sajt obrađuju i zašto.</p>
     reklamom, a nagradnu reklamu gledaš samo ako sam izabereš. Detalji su
     u odeljku „Reklame".</li>
   <li><strong>Premium je pretplata preko Google Play-a</strong> (Android)
-    <strong>ili jednokratna kupovina preko App Store-a</strong> (iPhone,
-    iPad; ranije jednokratne kupovine na Androidu važe i dalje): sve mape
+    <strong>ili App Store-a</strong> (iPhone, iPad; ranije jednokratne
+    kupovine važe i dalje): sve mape
     otvorene, bez reklama, pomoć bez ograničenja. Plaćanje obrađuje Google, odnosno Apple; podatke kartice
     ne vidimo. Detalji su u odeljcima „Premium kupovina" i „iPhone i
     iPad".</li>
@@ -270,8 +270,8 @@ Mi tim podacima ne pristupamo i ne spajamo ih sa telemetrijom.</p>
 <p><strong>Premium</strong> otvara sve mape, isključuje reklame i ukida
 dnevnu granicu za otkrivanje slova. Na Androidu je pretplata (mesečna ili
 godišnja, uz godišnju prvih 7 dana besplatno); ko ga je ranije kupio
-jednokratno, zadržava ga zauvek. Na iPhone-u i iPad-u je jednokratna
-kupovina (odeljak „iPhone i iPad").</p>
+jednokratno, zadržava ga zauvek. Na iPhone-u i iPad-u je ista pretplata,
+preko App Store-a (odeljak „iPhone i iPad").</p>
 <ul>
   <li><strong>Plaćanje obrađuje Google Play.</strong> Broj kartice, ime,
     adresu i ostale podatke o plaćanju vidi samo Google; mi ih ne dobijamo
@@ -315,14 +315,21 @@ Android, uz ove razlike:</p>
     dodaš i drugu prijavu (Opcije → Nalog). Ako ta prijava već ima svoj
     sačuvan napredak, pitamo te pre nego što dva naloga spojimo u jedan;
     spajanje ne može da se vrati.</li>
-  <li><strong>Premium preko App Store-a.</strong> Plaćanje obrađuje Apple;
+  <li><strong>Premium preko App Store-a.</strong> Premium je i ovde
+    pretplata (mesečna ili godišnja); ranije jednokratne kupovine važe i
+    dalje. Plaćanje obrađuje Apple;
     podatke o plaćanju ne dobijamo, i za njih važi
     <a href="https://www.apple.com/legal/privacy/">Appleova politika
     privatnosti</a>. Aplikacija od Apple-a dobija potvrdu kupovine (oznaku
-    transakcije i vreme). Bez prijave potvrda ostaje na uređaju; ako si
-    prijavljen, proveravamo Appleov potpis na njoj i čuvamo oznaku
-    transakcije uz nalog, da Premium važi i na drugim uređajima i na
-    sajtu. Povraćaj novca ide po Appleovim pravilima
+    transakcije i vreme, a kod pretplate i plan i do kada važi). Bez
+    prijave potvrda ostaje na uređaju; ako si prijavljen, proveravamo
+    Appleov potpis na njoj i uz nalog čuvamo oznaku transakcije i, kod
+    pretplate, do kada važi, da Premium važi i na drugim uređajima i na
+    sajtu; pri svakoj obnovi aplikacija nam pošalje novu potvrdu. U
+    telemetriju idu najviše isti događaji kao na Androidu (odeljak
+    „Premium kupovina"), bez iznosa i bez oznake transakcije. Pretplatu otkazuješ u
+    Podešavanjima telefona → tvoje ime → Pretplate; brisanje naloga u igri
+    je ne otkazuje. Povraćaj novca ide po Appleovim pravilima
     (<a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>);
     posle povraćaja Premium se gasi.</li>
   <li><strong>Podsetnik od verzije posle 0.8.90.</strong> Dnevni podsetnik
@@ -595,14 +602,16 @@ UK and Switzerland the app shows Google's consent message first; ads are
 requested only after it has been answered, and Google serves personalised
 or non-personalised ads according to that answer.
 Premium (all maps unlocked, no ads, unlimited letter reveals) is an
-optional auto-renewing subscription on Android (monthly or yearly; earlier
-one-time purchases stay valid) and a one-time purchase on iPhone and iPad,
-processed entirely by Google Play or Apple: we never receive card or
+optional auto-renewing subscription (monthly or yearly) through Google Play
+on Android and through the App Store on iPhone and iPad (earlier one-time
+purchases stay valid), processed entirely by Google Play or Apple: we never receive card or
 payment details, only the store's confirmation that Premium is owned or
 the subscription is active; telemetry records only offer, purchase-outcome
 and subscription-state events (plan, trial, cancellation, expiry) without
 amounts or purchase tokens. Refunds
-follow Google Play's refund policy. Uninstalling stops all collection.
+follow Google Play's or Apple's refund policy; deleting your in-game
+account does not cancel an App Store subscription (Settings → your name →
+Subscriptions). Uninstalling stops all collection.
 Retention (deleted automatically once a month): telemetry and crash
 reports 13 months, after which only aggregate counts without device
 identifiers remain; error reports keep their text while the puzzle is in
