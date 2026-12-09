@@ -55,10 +55,11 @@ koje podatke aplikacija i sajt obrađuju i zašto.</p>
     u odeljku „Reklame".</li>
   <li><strong>Premium je pretplata preko Google Play-a</strong> (Android)
     <strong>ili App Store-a</strong> (iPhone, iPad; ranije jednokratne
-    kupovine važe i dalje): sve mape
-    otvorene, bez reklama, pomoć bez ograničenja. Plaćanje obrađuje Google, odnosno Apple; podatke kartice
-    ne vidimo. Detalji su u odeljcima „Premium kupovina" i „iPhone i
-    iPad".</li>
+    kupovine važe i dalje), a <strong>na sajtu ukrstenereci.rs godišnja
+    pretplata preko Stripe-a</strong>: sve mape
+    otvorene, bez reklama, pomoć bez ograničenja. Plaćanje obrađuje Google, Apple, odnosno Stripe; podatke kartice
+    ne vidimo. Detalji su u odeljcima „Premium kupovina", „iPhone i
+    iPad" i „Premium kupljen na sajtu".</li>
   <li><strong>Sve ukrštenice se rešavaju lokalno</strong>, na tvom
     uređaju.</li>
   <li><strong>Aplikacija šalje tehničke podatke o igri</strong> — koje
@@ -177,7 +178,8 @@ sajtu. Bez prijave sve radi kao i do sada.</p>
     Premium, potvrdu kupovine ili pretplate (broj porudžbine, vreme i, kod
     pretplate, do kada važi), koju proveravamo kod Google Play-a; pretplatu
     proveravamo ponovo dok traje, da Premium na nalogu prestane kad ona
-    istekne.</li>
+    istekne. Za Premium kupljen na sajtu čuvamo podatke pretplate od
+    Stripe-a (odeljak „Premium kupljen na sajtu").</li>
   <li><strong>Zašto.</strong> Samo da isti napredak i Premium imaš na
     svakom telefonu i na sajtu ukrstenereci.rs. Ne koristimo ih za reklame,
     ne prodajemo ih i ne delimo ih ni sa kim.</li>
@@ -189,7 +191,8 @@ sajtu. Bez prijave sve radi kao i do sada.</p>
     <a href="https://ukrstenereci.rs/nalog/">ukrstenereci.rs/nalog/</a>;
     brisanje je odmah i ne može da se vrati. Premium kupljen preko Google
     Play-a (pretplata dok traje) ostaje tvoj na telefonu i posle brisanja
-    naloga („Vrati kupovinu").</li>
+    naloga („Vrati kupovinu"). Pretplata kupljena na sajtu se brisanjem
+    naloga odmah otkazuje i više se ništa ne naplaćuje.</li>
   <li><strong>Googleova pravila.</strong> Upotreba i prenos podataka koje
     dobijamo od Google API-ja pridržavaju se
     <a href="https://developers.google.com/terms/api-services-user-data-policy">Google
@@ -404,15 +407,20 @@ obrađuju ih:</p>
   <li><strong>Anthropic</strong> (SAD) — tu kopiju čitaju radne sesije
     Claude-a, Anthropicovog AI asistenta, sa kojim pregledamo prijave
     grešaka, tražimo preteške ukrštenice i pravimo izveštaje o igri.</li>
+  <li><strong>Stripe</strong> (Stripe Payments Europe Ltd., Irska) i
+    <strong>Link</strong>, servis Stripe-a i prodavac pri kupovini na sajtu
+    (Stripe Managed Payments) — plaćanje Premiuma na sajtu (odeljak
+    „Premium kupljen na sajtu").</li>
 </ul>
 <p>Za sopstvene svrhe podatke dobijaju samo Google, za reklame (odeljak
-„Reklame"), i Google Play, odnosno Apple, za plaćanje Premiuma. Merenje
+„Reklame"), Google Play, odnosno Apple, za plaćanje Premiuma, i Stripe i
+Link za plaćanje Premiuma na sajtu. Merenje
 kampanje na Androidu (Firebase) Google obrađuje za nas, kao obrađivač
 (odeljak „Merenje reklamne kampanje").</p>
-<p><strong>Prenos van Evrope.</strong> Google, Apple, GitHub i Anthropic mogu
+<p><strong>Prenos van Evrope.</strong> Google, Apple, Stripe, GitHub i Anthropic mogu
 podatke da obrađuju i van Evrope, posebno u SAD. Google se, prema sopstvenim
 navodima, oslanja na sertifikat po okviru Data Privacy Framework ili na
-standardne ugovorne klauzule. Za Apple, GitHub i Anthropic važe garancije
+standardne ugovorne klauzule. Za Apple, Stripe, GitHub i Anthropic važe garancije
 koje oni sami navode u svojim pravilima o privatnosti i ugovorima (na primer
 Data Privacy Framework ili standardne ugovorne klauzule).</p>
 
@@ -473,7 +481,8 @@ svesno lične podatke dece.</p>
     13 meseci posle isteka nagrade; ishod pregledane prijave dok postoji i
     sama prijava.</li>
   <li><strong>Nalog:</strong> dok ga ne obrišeš; brisanje je odmah. U rezervnim kopijama baze
-    (za oporavak posle kvara) obrisani podaci ostaju još najviše 7 dana.</li>
+    (za oporavak posle kvara) obrisani podaci ostaju još najviše 7 dana.
+    Pretplata kupljena na sajtu se brisanjem naloga odmah otkazuje.</li>
   <li><strong>Prijatelji:</strong> bodovi za poslednjih osam nedelja; profil
     dok ga ne obrišeš ili ne zatražiš brisanje. Nedeljna lista svih igrača
     (samo ako si se u nju uključio: nadimak, kod i bodovi te nedelje) čuva se
@@ -491,7 +500,9 @@ svesno lične podatke dece.</p>
   <li><strong>Merenje kampanje (Firebase, Android):</strong> pojedinačni
     događaji u Google Analytics-u najviše 14 meseci, pa ostaju samo zbirni
     brojevi.</li>
-  <li>Za podatke koje Google i Apple obrađuju za sebe važe njihovi rokovi.</li>
+  <li>Za podatke koje Google, Apple i Stripe (Link) obrađuju za sebe važe
+    njihovi rokovi; račune za kupovinu na sajtu čuva Stripe, odnosno
+    Link.</li>
 </ul>
 <p>Brisanje i ostala prava (odeljak „Pravni osnov i tvoja prava") tražiš na
 adresu ispod. Pošto ne znamo ko si, uz zahtev nam treba nešto po čemu ćemo
@@ -513,7 +524,8 @@ utičemo; reklamni ID brišeš u podešavanjima uređaja.</p>
 <h2>Sajt ukrstenereci.rs</h2>
 <p>Iste ukrštenice mogu da se rešavaju i u pregledaču, na
 <a href="https://ukrstenereci.rs">ukrstenereci.rs</a> — bez obaveznog
-naloga i bez reklama; besplatne su tri ukrštenice dnevno.
+naloga i bez reklama; besplatne su tri ukrštenice dnevno, a sa Premiumom
+(iz aplikacije ili kupljenim na sajtu) sve, bez granice.
 <strong>Napredak</strong> (rešene ukrštenice, upisana slova, ukrštenice
 započete danas zbog dnevne granice, izbor pisma, tvoj odgovor na pitanje o
 kolačićima) čuva se
@@ -526,8 +538,9 @@ dobija samo njegov nadimak (vidi „Prijatelji i poziv").</p>
 Beleži se koja strana je otvorena, odakle je poseta stigla, vrsta
 pregledača i uređaja, i događaji u igri: početa i rešena ukrštenica, vreme
 rešavanja, broj otkrivenih slova, promena pisma, dostignuta dnevna granica
-od tri ukrštenice i prikazana ponuda aplikacije posle nje, i klik na link
-aplikacije.
+od tri ukrštenice i prikazana ponuda aplikacije posle nje, klik na link
+aplikacije, i kod Premiuma na sajtu: otvorena ponuda, izabrana zemlja,
+pokrenuto i završeno plaćanje (bez iznosa i bez podataka o plaćanju).
 Posetioci se razlikuju samo u okviru jednog dana, po anonimnom zbiru koji
 PostHog računa iz datuma, IP adrese i pregledača; IP adresa se ne čuva.
 Sajt ne prikazuje reklame.</p>
@@ -542,6 +555,31 @@ Podatke obrađuje Google prema
 Ako ne prihvatiš, Google Analytics se uopšte ne učitava i sajt radi isto.
 Odgovor se pamti u tvom pregledaču, a menjaš ga linkom „Kolačići" na dnu
 svake strane.</p>
+<h3 id="kupovina-na-sajtu">Premium kupljen na sajtu</h3>
+<p>Premium se na sajtu kupuje posle prijave Google nalogom (odeljak
+„Prijava Google nalogom"), da bi važio i u aplikaciji. Da bi prijava i
+Premium važili, sajt u tvom pregledaču čuva ključ prijave, adresu e-pošte i
+do kada Premium važi; odjavom se brišu.</p>
+<p>Plaćanje vodi <strong>Stripe</strong> (Stripe Payments Europe Ltd., Irska),
+preko usluge Stripe Managed Payments: prodavac je <strong>Link</strong>,
+servis Stripe-a, koji obračunava PDV i šalje račun mejlom. Podatke kartice
+unosiš direktno na Stripe-ovoj strani za plaćanje; broj kartice i ostale
+podatke o plaćanju ne vidimo. Stripe-u dajemo broj tvog naloga (da plaćanje
+stigne na pravi nalog), adresu e-pošte (za račun i upravljanje pretplatom)
+i zemlju koju izabereš pre plaćanja. Od Stripe-a dobijamo i uz nalog čuvamo:
+Stripe-ov broj kupca i pretplate, stanje pretplate, početak i kraj plaćene
+godine i da li je otkazana. Stripe i Link podatke o plaćanju i kupovini
+obrađuju kao samostalni rukovaoci, i radi sprečavanja prevara; važi
+<a href="https://stripe.com/privacy">Stripe-ova politika privatnosti</a>.</p>
+<p>Pretplatom upravljaš (kartica, računi, otkaz) linkom „Upravljaj
+pretplatom" iz mejla ili na sajtu u Opcijama. Ako obrišeš nalog, pretplata
+se odmah otkazuje i više se ništa ne naplaćuje.</p>
+<!-- Premium na sajtu (vlasnik 6.12 i 9.12; docs/PLACANJE_SAJT_SR.md):
+     web/src/premium.js i nalog.js (uk:nalog = token, mejl, Premium i rok),
+     backend/stripe_web.py (premium_web na nalogu: pretplata, kupac, status,
+     od/do, otkaz; metadata.nalog, client_reference_id, metadata.zemlja;
+     customer_email). Isti tekst ide i u dappadox.github.io/privacy.html.
+     Na ovoj strani NEMA linka ka /premium/ (Google Play i Apple pravila). -->
 
 <h2 id="gdpr">Pravni osnov i tvoja prava (GDPR i švajcarski zakon)</h2>
 <p>Rukovalac podacima je Zigic Digital iz Švajcarske (adresa na vrhu). Važi
@@ -562,8 +600,8 @@ piše u odeljcima iznad; ovde je ono što GDPR traži dodatno.</p>
     iPad-u i linkom „Kolačići" na sajtu.</li>
   <li><strong>Ugovor (tačka b):</strong> nalog i isti napredak na više
     uređaja, Prijatelji i nedeljna tabela, Premium (provera kupovine ili
-    pretplate kod Google Play-a ili Apple-a) i nagrade za prijave i
-    pozive.</li>
+    pretplate kod Google Play-a ili Apple-a, i kupovina na sajtu preko
+    Stripe-a) i nagrade za prijave i pozive.</li>
   <li><strong>Legitimni interes (tačka f):</strong> telemetrija, prijave
     grešaka i izveštaji o padu — i njihova kopija na GitHub-u koju
     pregledamo uz Claude-a — da bismo ispravljali opise i greške i
@@ -602,7 +640,7 @@ zaštitu podataka i javnost (EDÖB)</a>.</p>
 <h3>Prenos van EU</h3>
 <p>Naš server i baza su u Belgiji (EU). Rukovalac je u Švajcarskoj, za koju
 je Evropska komisija utvrdila primeren nivo zaštite podataka. Za prenos u
-SAD Google, Apple, GitHub (Microsoft) i Anthropic se oslanjaju na Data
+SAD Google, Apple, Stripe, GitHub (Microsoft) i Anthropic se oslanjaju na Data
 Privacy Framework, ako su po njemu sertifikovani, a inače na standardne
 ugovorne klauzule Evropske komisije (čl. 46 st. 2 tačka c GDPR), odnosno
 odgovarajuće ugovore po pravu Velike Britanije; više u odeljku „Gde podaci
@@ -669,7 +707,16 @@ and subscription-state events (plan, trial, cancellation, expiry) without
 amounts or purchase tokens. Refunds
 follow Google Play's or Apple's refund policy; deleting your in-game
 account does not cancel an App Store subscription (Settings → your name →
-Subscriptions). Uninstalling stops all collection.
+Subscriptions). On the website ukrstenereci.rs Premium is a yearly
+subscription bought after Google sign-in; payment is handled by Stripe
+(Stripe Payments Europe Ltd., Ireland) through Stripe Managed Payments, with
+Link, a Stripe service, as the seller, who charges VAT and emails the
+receipt. We never see card details; we give Stripe your account number,
+email address and the country you choose, and store Stripe's customer and
+subscription IDs, the subscription status, the paid period and whether it
+was cancelled. Stripe and Link process payment data as independent
+controllers under Stripe's privacy policy. Deleting your account cancels a
+website subscription immediately. Uninstalling stops all collection.
 Retention (deleted automatically once a month): telemetry and crash
 reports 13 months, after which only aggregate counts without device
 identifiers remain; error reports keep their text while the puzzle is in
