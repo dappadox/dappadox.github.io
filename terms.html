@@ -26,7 +26,7 @@
 <main>
   <div class="glyph"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <h1>Uslovi korišćenja — Ukrštenica</h1>
-<p class="meta">Važe od 8. decembra 2026. (prethodna verzija: 3. decembar 2026.)</p>
+<p class="meta">Važe od 9. decembra 2026. (prethodna verzija: 8. decembar 2026.)</p>
 
 <p>Ovi uslovi važe za aplikaciju <strong>Ukrštenica</strong> — u Google
 Play prodavnici navedenu kao <strong>„Ukrštene reči: Skandinavka"</strong>,
@@ -43,7 +43,8 @@ ove uslove. Ako se sa njima ne slažeš, nemoj ih koristiti.</p>
   <li><strong>Igra je besplatna.</strong> Premium je opcion. To je
     pretplata (mesečna ili godišnja; uz godišnju prvih 7 dana besplatno)
     preko Google Play-a na Androidu, odnosno preko App Store-a na iPhone-u
-    i iPad-u, i otkazuješ je kad hoćeš. Ko je Premium ranije kupio
+    i iPad-u, i otkazuješ je kad hoćeš. Na sajtu ukrstenereci.rs Premium
+    je godišnja pretplata preko Stripe-a. Ko je Premium ranije kupio
     jednokratno, zadržava ga zauvek.</li>
   <li><strong>Nalog nije obavezan.</strong> Prijava Google nalogom je
     opciona i služi da isti napredak imaš na više uređaja.</li>
@@ -141,6 +142,47 @@ reklame.</p>
     Ako se prijaviš u igri, Premium važi i na drugom uređaju i na sajtu
     ukrstenereci.rs — pretplata dok traje.</li>
 </ul>
+
+<h3 id="kupovina-na-sajtu">Pretplata na sajtu ukrstenereci.rs</h3>
+<ul>
+  <li><strong>Šta dobijaš.</strong> Na sajtu: sve ukrštenice bez dnevne
+    granice i sva mesta na putu kroz Srbiju. U aplikaciji, kad se prijaviš
+    istim Google nalogom: isto što i pretplata iz prodavnice, pre svega igru
+    bez reklama.</li>
+  <li><strong>Cena i plaćanje.</strong> 990 RSD godišnje, unapred. Kupuje se
+    posle prijave Google nalogom, da bi Premium važio i u aplikaciji.
+    Plaćanje vodi <strong>Stripe</strong>; broj kartice i ostale podatke o
+    plaćanju ne vidimo.</li>
+  <li><strong>Prodavac.</strong> Pretplatu ti u naše ime prodaje
+    <strong>Link</strong>, servis Stripe-a (Stripe Managed Payments). On
+    obračunava PDV i šalje račun mejlom, a uz ove uslove važe i njegovi
+    uslovi, prikazani pri plaćanju. Pre plaćanja izaberi zemlju u kojoj
+    živiš. Iz Bosne i Hercegovine, Crne Gore, Severne Makedonije i sa Kosova
+    se Premium na sajtu za sada ne kupuje; tamo se kupuje u aplikaciji, po
+    istoj ceni.</li>
+  <li><strong>Obnova.</strong> Pretplata se sama obnavlja svake godine i
+    naplaćuje istim načinom plaćanja, dok je ne otkažeš.</li>
+  <li><strong>Otkaz.</strong> Bilo kad: linkom „Upravljaj pretplatom" iz
+    mejla posle kupovine ili na sajtu, u Opcijama → „Upravljaj pretplatom".
+    Premium važi do kraja plaćene godine; posle toga se više ništa ne
+    naplaćuje.</li>
+  <li><strong>Povraćaj novca</strong> ide po pravilima prodavca (Link) i
+    propisima tvoje zemlje. Ako je naplaćeno dvaput ili greškom, piši nam
+    (odeljak „Kontakt").</li>
+  <li><strong>Nema dvostruke pretplate.</strong> Ako tvoj nalog već ima
+    Premium (na primer iz Google Play-a ili App Store-a), sajt ne nudi
+    drugu kupovinu.</li>
+  <li><strong>Brisanje naloga.</strong> Ako obrišeš nalog, pretplata se
+    odmah otkazuje i više se ništa ne naplaćuje; ostatak plaćene godine
+    propada.</li>
+</ul>
+<!-- Kupovina na sajtu (vlasnik 6.12 i 9.12; docs/PLACANJE_SAJT_SR.md):
+     Stripe Checkout sa Managed Payments za sve kupce (Link prodavac), BA/ME/MK/XK
+     bez prodaje (backend/stripe_web.py, SAJTOVI["sr"]). Na ovoj strani NEMA
+     linka ka /premium/ (Google Play i Apple pravila). Isti tekst ide i u
+     dappadox.github.io/terms.html.
+     PROVERI: povraćaj (pravila Link-a; dupla naplata i greška se vraćaju) —
+     predlog sesije, vlasnik potvrđuje. -->
 
 <h2>Reklame</h2>
 <p>Aplikacija bez Premiuma prikazuje reklame preko Googleovog AdMob-a:
@@ -242,7 +284,14 @@ through the App Store (monthly or yearly, 7 days free on the yearly plan
 for first-time subscribers): payment is charged to your Apple account at
 confirmation, it renews unless cancelled at least 24 hours before the end
 of the current period, and you manage or cancel it in Settings → your
-name → Subscriptions.
+name → Subscriptions. On the website ukrstenereci.rs Premium is a yearly
+subscription (990 RSD, after Google sign-in) sold on our behalf by Link, a
+Stripe service (Stripe Managed Payments), which charges VAT and emails the
+receipt; it renews every year until you cancel via the "Upravljaj
+pretplatom" link in the email or in Options on the website, stays active
+until the end of the paid year, is not sold to Bosnia and Herzegovina,
+Montenegro, North Macedonia or Kosovo for now, and is cancelled immediately
+if you delete your account.
 Prices are shown before you confirm, and payment and refunds are handled
 by Google Play or Apple under their own policies. Without Premium, ads are served by Google AdMob (an
 occasional interstitial after solving and an optional rewarded ad;
