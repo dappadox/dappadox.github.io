@@ -73,9 +73,10 @@ koje podatke aplikacija i sajt obrađuju i zašto.</p>
     nedeljni zbir bodova; vide ih tvoji prijatelji, a svi igrači samo ako
     sam uključiš listu svih igrača. Ko ima tvoj kod, vidi samo nadimak.
     Vidi „Prijatelji i poziv".</li>
-  <li><strong>Na Androidu merimo reklamnu kampanju</strong> preko Googleovog
-    Firebase-a: da li je igrač iz kampanje počeo i rešio ukrštenicu, kupio
-    Premium i koliko su donele reklame. U Evropi tek uz tvoj pristanak. Vidi
+  <li><strong>Merimo reklamnu kampanju</strong> (Android, a na iPhone-u i
+    iPad-u od verzije posle 0.9.0) preko Googleovog Firebase-a: da li je
+    igrač iz kampanje počeo i rešio ukrštenicu, kupio Premium i koliko su
+    donele reklame. U Evropi tek uz tvoj pristanak. Vidi
     „Merenje reklamne kampanje".</li>
 </ul>
 
@@ -277,21 +278,25 @@ Mi tim podacima ne pristupamo i ne spajamo ih sa telemetrijom.</p>
     u Podešavanja → Privatnost i bezbednost → Praćenje.</li>
 </ul>
 
-<h2 id="merenje">Merenje reklamne kampanje (Firebase, samo Android)</h2>
+<h2 id="merenje">Merenje reklamne kampanje (Firebase)</h2>
 <p>Aplikaciju oglašavamo preko Google Ads-a. Da bi Google znao koje reklame
 dovode igrače koji zaista igraju, a ne samo instaliraju aplikaciju, Android
-aplikacija (od izdanja iz decembra 2026) koristi <strong>Google Analytics za
-Firebase</strong>. Na iPhone-u i iPad-u ga nema.</p>
+aplikacija (od izdanja iz decembra 2026) i aplikacija za iPhone i iPad (od
+verzije posle 0.9.0) koriste <strong>Google Analytics za Firebase</strong>.</p>
 <ul>
   <li><strong>Šta se šalje.</strong> Pet događaja: prva započeta
     ukrštenica, prva rešena i peta rešena (svaki samo jednom), kupovina
     Premiuma sa iznosom i valutom (bez podataka o plaćanju) i prihod od
     prikazane reklame (iznos koji AdMob javi za taj prikaz). Uz njih Firebase
     sam beleži osnovne događaje (prvo otvaranje, početak korišćenja,
-    ažuriranje aplikacije) i podatke o uređaju i aplikaciji: model i verziju
+    ažuriranje aplikacije; na iPhone-u i iPad-u i kupovinu u aplikaciji:
+    proizvod, cenu i valutu) i podatke o uređaju i aplikaciji: model i verziju
     sistema, verziju aplikacije, jezik, zemlju i približnu lokaciju (Google
     je izvodi iz IP adrese, koju ne čuva), identifikator instalacije za
-    Firebase i, uz pristanak gde je potreban, reklamni ID.</li>
+    Firebase i, na Androidu uz pristanak gde je potreban, reklamni ID. Na
+    iPhone-u i iPad-u Firebase ne koristi reklamni ID (IDFA) ni Appleov
+    identifikator za izdavača (IDFV), šta god da izabereš u prozoru
+    „Dozvoli praćenje".</li>
   <li><strong>Šta se ne šalje.</strong> Ime, adresa e-pošte, Google nalog,
     nadimak, tvoji odgovori i prijave grešaka. Firebase podatke ne spajamo sa
     telemetrijom iz odeljka „Podaci koje aplikacija šalje".</li>
@@ -311,8 +316,10 @@ Firebase</strong>. Na iPhone-u i iPad-u ga nema.</p>
     Googleovoj poruci o pristanku (istoj kao za reklame). Merenje radi samo
     ako si pristao na čuvanje podataka na uređaju i merenje; reklamni ID i
     podaci za reklame idu samo uz pristanak na reklamne svrhe. Izbor menjaš u
-    Opcije → Ostalo → „Pristanak za reklame". Van tih zemalja merenje je
-    uključeno; reklamni ID možeš da obrišeš u podešavanjima Androida.</li>
+    Opcije → Ostalo → „Pristanak za reklame". Na iPhone-u i iPad-u ta
+    poruka stiže pre prve reklame, pa u tim zemljama Firebase do tada ne
+    šalje ništa. Van tih zemalja merenje je uključeno; reklamni ID možeš da
+    obrišeš u podešavanjima Androida.</li>
 </ul>
 
 <h2>Premium kupovina</h2>
@@ -385,6 +392,10 @@ Android, uz ove razlike:</p>
     je i ovde lokalno obaveštenje (vidi „Obaveštenja"); dozvolu traži
     Appleov prozor, a podsetnik se isključuje u Opcijama aplikacije ili u
     Podešavanjima telefona. Prva verzija (0.8.90) nema podsetnik.</li>
+  <li><strong>Merenje kampanje bez reklamnog ID-a.</strong> Od verzije
+    posle 0.9.0 i ovde važi odeljak „Merenje reklamne kampanje" (isti
+    događaji, isti pristanak), ali bez reklamnog ID-a (IDFA) i bez Appleovog
+    identifikatora za izdavača (IDFV). Prethodne verzije Firebase nemaju.</li>
   <li><strong>Provera nove verzije.</strong> Aplikacija pita Appleovu javnu
     pretragu App Store-a koja je poslednja verzija; šalje se samo broj
     aplikacije i zemlja prodavnice.</li>
@@ -415,7 +426,7 @@ obrađuju ih:</p>
 <p>Za sopstvene svrhe podatke dobijaju samo Google, za reklame (odeljak
 „Reklame"), Google Play, odnosno Apple, za plaćanje Premiuma, i Stripe i
 Link za plaćanje Premiuma na sajtu. Merenje
-kampanje na Androidu (Firebase) Google obrađuje za nas, kao obrađivač
+kampanje (Firebase) Google obrađuje za nas, kao obrađivač
 (odeljak „Merenje reklamne kampanje").</p>
 <p><strong>Prenos van Evrope.</strong> Google, Apple, Stripe, GitHub i Anthropic mogu
 podatke da obrađuju i van Evrope, posebno u SAD. Google se, prema sopstvenim
@@ -497,7 +508,7 @@ svesno lične podatke dece.</p>
     na zahtev i ranije.</li>
   <li><strong>Na tvom uređaju</strong> podaci ostaju dok ne obrišeš
     aplikaciju.</li>
-  <li><strong>Merenje kampanje (Firebase, Android):</strong> pojedinačni
+  <li><strong>Merenje kampanje (Firebase):</strong> pojedinačni
     događaji u Google Analytics-u najviše 14 meseci, pa ostaju samo zbirni
     brojevi.</li>
   <li>Za podatke koje Google, Apple i Stripe (Link) obrađuju za sebe važe
@@ -593,7 +604,7 @@ piše u odeljcima iznad; ovde je ono što GDPR traži dodatno.</p>
     čitanje podataka na uređaju za reklame, ako pristaneš u Googleovoj
     poruci (odeljak „Reklame"); na iPhone-u i iPad-u uz to Appleovo
     „Dozvoli praćenje"; merenje reklamne kampanje preko Firebase-a na
-    Androidu (odeljak „Merenje reklamne kampanje"); Google Analytics na
+    Androidu, iPhone-u i iPad-u (odeljak „Merenje reklamne kampanje"); Google Analytics na
     sajtu, ako prihvatiš kolačiće.
     Pristanak povlačiš kad hoćeš, za ubuduće: u aplikaciji (Opcije → Ostalo
     → „Pristanak za reklame"), u podešavanjima praćenja na iPhone-u i
