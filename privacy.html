@@ -213,7 +213,8 @@ obavezan.</p>
   <li><strong>Šta čuvamo.</strong> Nasumični identifikator profila i tajni
     ključ kojim se aplikacija javlja (na serveru samo njegov otisak), tvoj
     kod od četiri znaka, nadimak ako ga upišeš, zbir bodova i broj rešenih
-    ukrštenica po nedelji (poslednjih osam nedelja; uz zbir i bodovi sa svakog
+    ukrštenica po nedelji (poslednjih osam nedelja, a za starije nedelje samo
+    jedan ukupan zbir, za prikaz „svih vremena“; uz zbir i bodovi sa svakog
     telefona posebno, pod identifikatorom profila tog telefona), spisak tvojih prijatelja,
     ko te je pozvao, do kada traje „bez reklama" kao nagrada za poziv, da li
     si uključio listu svih igrača i ko je prijavio tvoj nadimak. Uz to
@@ -225,11 +226,13 @@ obavezan.</p>
     u taj jedan; na mestu starog ostaje samo oznaka da je spojen, da bi se
     telefon koji ga još koristi javljao pod pravim profilom.</li>
   <li><strong>Ko šta vidi.</strong> Tvoji prijatelji vide tvoj nadimak (ili
-    „Igrač" i tvoj kod, ako nadimka nema), bodove i broj rešenih te nedelje.
+    „Igrač" i tvoj kod, ako nadimka nema), bodove i broj rešenih te nedelje
+    i ukupno („svih vremena“).
     Ko ima tvoj kod — na primer iz linka koji si poslao — od servera može da
     dobije samo tvoj nadimak. Na <strong>listi svih igrača</strong> si samo
     ako je sam uključiš (Prijatelji → Svi igrači); tada svi igrači aplikacije
-    vide tvoj nadimak i bodove te nedelje, a isključivanjem nestaješ sa nje.
+    vide tvoj nadimak i bodove te nedelje i ukupno, a isključivanjem nestaješ
+    sa nje.
     Nadimak koji prijave tri igrača tamo se prikazuje kao „Igrač" i kod.</li>
   <li><strong>Link koji šalješ.</strong> Kad podeliš rezultat, link nosi tvoj
     kod (<code>od=…</code>), da primalac vidi ko ga izaziva i da posle
@@ -504,10 +507,11 @@ svesno lične podatke dece.</p>
   <li><strong>Nalog:</strong> dok ga ne obrišeš; brisanje je odmah. U rezervnim kopijama baze
     (za oporavak posle kvara) obrisani podaci ostaju još najviše 7 dana.
     Pretplata kupljena na sajtu se brisanjem naloga odmah otkazuje.</li>
-  <li><strong>Prijatelji:</strong> bodovi za poslednjih osam nedelja; profil
-    dok ga ne obrišeš ili ne zatražiš brisanje. Nedeljna lista svih igrača
-    (samo ako si se u nju uključio: nadimak, kod i bodovi te nedelje) čuva se
-    13 meseci.</li>
+  <li><strong>Prijatelji:</strong> bodovi za poslednjih osam nedelja i ukupan
+    zbir starijih; profil dok ga ne obrišeš ili ne zatražiš brisanje. Nedeljna
+    lista svih igrača (samo ako si se u nju uključio: nadimak, kod i bodovi te
+    nedelje) čuva se 13 meseci, a lista „svih vremena“ (nadimak, kod i ukupni
+    bodovi) dok je ne isključiš ili ne obrišeš profil.</li>
   <li><strong>Zapisi rada servera</strong> (Google Cloud; uz svaki zahtev i
     IP adresa): 30 dana.</li>
   <li><strong>Radne kopije</strong> telemetrije i prijava grešaka (odeljak
