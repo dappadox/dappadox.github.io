@@ -48,7 +48,7 @@ koje podatke aplikacija i sajt obrađuju i zašto.</p>
     više uređaja — vidi „Prijava Google nalogom" i „iPhone i iPad".</li>
   <li><strong>Ima reklama.</strong> Na Androidu, a na iPhone-u i iPad-u od
     verzije posle 0.8.90 (prva verzija za iPhone i iPad ih nema).
-    Prikazuje ih Googleov AdMob: kratka
+    Prikazuje ih Googleov AdMob (preko njega i druge reklamne mreže): kratka
     reklama može da se pojavi posle rešene ukrštenice (nikad posle
     dnevne), dok rešavaš iznad mreže može da stoji mala traka sa
     reklamom, a nagradnu reklamu gledaš samo ako sam izabereš. Detalji su
@@ -270,6 +270,15 @@ reklamama i klikovima. Ti podaci idu Googleu i za njih važi
 privatnosti</a>; kako Google koristi podatke iz aplikacija partnera piše na
 <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.
 Mi tim podacima ne pristupamo i ne spajamo ih sa telemetrijom.</p>
+<p><strong>Druge reklamne mreže preko Googlea.</strong> Google zahtev za
+reklamu nudi i drugim reklamnim mrežama sa kojima imamo ugovor: Index
+Exchange, Magnite, OpenX, PubMatic, Equativ, Media.net, Smaato, Verve,
+Yieldmo, Nexxen i OneTag. One se za mesto reklame nadmeću preko Googlea i od Googlea dobijaju podatke
+iz zahteva (opisane iznad); svaka ih koristi prema svojoj politici
+privatnosti. U Evropskom ekonomskom prostoru, Velikoj Britaniji i
+Švajcarskoj zahtev nose zajedno sa tvojim izborom iz Googleove poruke o
+pristanku i prema njemu prikazuju prilagođenu ili neprilagođenu
+reklamu.</p>
 <ul>
   <li><strong>U Evropskom ekonomskom prostoru, Velikoj Britaniji i
     Švajcarskoj</strong> aplikacija pre prve reklame prikaže Googleovu
@@ -439,8 +448,9 @@ obrađuju ih:</p>
     prodavac pri kupovini na sajtu za kupce iz Bosne i Hercegovine, Crne Gore, Severne Makedonije i sa Kosova i Metohije — plaćanje Premiuma
     na sajtu (odeljak „Premium kupljen na sajtu").</li>
 </ul>
-<p>Za sopstvene svrhe podatke dobijaju samo Google, za reklame (odeljak
-„Reklame"), Google Play, odnosno Apple, za plaćanje Premiuma, i Stripe,
+<p>Za sopstvene svrhe podatke dobijaju samo Google i reklamne mreže koje se
+preko Googlea nadmeću za reklame (odeljak „Reklame"), Google Play, odnosno
+Apple, za plaćanje Premiuma, i Stripe,
 Link i Paddle za plaćanje Premiuma na sajtu. Merenje
 kampanje (Firebase) Google obrađuje za nas, kao obrađivač
 (odeljak „Merenje reklamne kampanje").</p>
@@ -449,7 +459,8 @@ podatke da obrađuju i van Evrope, posebno u SAD. Google se, prema sopstvenim
 navodima, oslanja na sertifikat po okviru Data Privacy Framework ili na
 standardne ugovorne klauzule. Za Apple, Stripe, Paddle, GitHub i Anthropic važe garancije
 koje oni sami navode u svojim pravilima o privatnosti i ugovorima (na primer
-Data Privacy Framework ili standardne ugovorne klauzule).</p>
+Data Privacy Framework ili standardne ugovorne klauzule). Isto važi i za
+reklamne mreže iz odeljka „Reklame".</p>
 
 <h2>Kopija napretka</h2>
 <p>Bez prijave napredak napušta uređaj <strong>samo na tvoj zahtev i samo
@@ -682,8 +693,9 @@ zaštitu podataka i javnost (EDÖB)</a>.</p>
 <h3>Prenos van EU</h3>
 <p>Naš server i baza su u Belgiji (EU). Rukovalac je u Švajcarskoj, za koju
 je Evropska komisija utvrdila primeren nivo zaštite podataka. Za prenos u
-SAD Google, Apple, Stripe, Paddle, GitHub (Microsoft) i Anthropic se oslanjaju na Data
-Privacy Framework, ako su po njemu sertifikovani, a inače na standardne
+SAD Google, Apple, Stripe, Paddle, GitHub (Microsoft), Anthropic i reklamne mreže
+iz odeljka „Reklame" se oslanjaju na Data Privacy Framework, ako su po
+njemu sertifikovani, a inače na standardne
 ugovorne klauzule Evropske komisije (čl. 46 st. 2 tačka c GDPR), odnosno
 odgovarajuće ugovore po pravu Velike Britanije; više u odeljku „Gde podaci
 idu".</p>
@@ -737,10 +749,14 @@ banner above the grid while solving (full screen width, height chosen by Google)
 The AdMob SDK processes the device advertising ID, IP address, device
 information and ad-interaction data under
 <a href="https://policies.google.com/privacy">Google's privacy policy</a>;
-we neither access nor combine that data with our telemetry. In the EEA, the
+we neither access nor combine that data with our telemetry. Google also
+offers each ad request to other ad networks we have agreements with (Index
+Exchange, Magnite, OpenX, PubMatic, Equativ, Media.net, Smaato, Verve,
+Yieldmo, Nexxen and OneTag); they bid through Google, receive the request
+data from Google and use it under their own privacy policies. In the EEA, the
 UK and Switzerland the app shows Google's consent message first; ads are
-requested only after it has been answered, and Google serves personalised
-or non-personalised ads according to that answer.
+requested only after it has been answered, and Google and those networks
+serve personalised or non-personalised ads according to that answer.
 Premium (all maps unlocked, no ads, unlimited letter reveals) is an
 optional auto-renewing subscription (monthly or yearly) through Google Play
 on Android and through the App Store on iPhone and iPad (earlier one-time
