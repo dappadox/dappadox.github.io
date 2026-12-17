@@ -29,7 +29,7 @@
 <main>
   <div class="glyph"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <h1>Politika privatnosti — Ukrštenica</h1>
-<p class="meta">Poslednja izmena: 14. decembar 2026.</p>
+<p class="meta">Poslednja izmena: 17. decembar 2026.</p>
 
 <p>Aplikaciju <strong>Ukrštenica</strong> — u Google Play prodavnici i u
 App Store-u navedenu kao <strong>„Ukrštene reči: Skandinavka"</strong>, paket
@@ -110,8 +110,8 @@ koji obrađuje Google, ne mi:</p>
   <tr><td>Vreme rešavanja</td><td><code>6:29</code></td>
       <td>kalibracija težine</td></tr>
   <tr><td>Odakle je instalacija stigla (samo Android)</td><td>kako to javi
-      Google Play: „Google Play", link sa ukrstenereci.rs ili poziv
-      prijatelja, uz dan instalacije</td>
+      Google Play: „Google Play", link sa ukrstenereci.rs, poziv
+      prijatelja ili Google oglas (samo da ili ne), uz dan instalacije</td>
       <td>da znamo kako igrači nalaze aplikaciju</td></tr>
   <tr><td>Razlog kad reklama ne stigne</td><td>kod ili tekst greške i
       trajanje učitavanja; na Androidu i da li je na telefonu uključen
@@ -255,8 +255,8 @@ obavezan.</p>
     preko celog ekrana — nikad tokom rešavanja, nikad posle dnevne
     zagonetke, prve tri rešene uvek prolaze bez ijedne, i između dve
     reklame stoji razmak od najmanje tri minuta;</li>
-  <li><strong>traka iznad mreže</strong> (mala reklama 320 × 50) može da
-    stoji dok rešavaš, ako na ekranu ima mesta i ako je reklama već
+  <li><strong>traka iznad mreže</strong> (reklama preko širine ekrana,
+    visinu bira Google) može da stoji dok rešavaš, ako na ekranu ima mesta i ako je reklama već
     učitana; nema je u prve tri rešene, na dnevnoj zagonetki ni uz
     Premium;</li>
   <li><strong>nagradna reklama</strong> se pušta isključivo na tvoj dodir,
@@ -706,7 +706,8 @@ iOS send it to our earlier Google Apps Script endpoint): a device identifier
 (Android ID on Android, which survives reinstalls and is used to restore
 solved puzzles after a reinstall; a random install id on iOS), a random
 install id, app version, device model and OS version, gameplay events,
-solve times, the install source reported by Google Play, ad-load failure
+solve times, the install source reported by Google Play (including only
+whether the install came from a Google ad), ad-load failure
 reasons, crash reports and user-submitted error reports. It contains no
 name or email address and is never linked to an account. A daily copy of
 events and error reports is kept in our private GitHub repository (GitHub /
@@ -731,7 +732,8 @@ and transfer of information received from Google APIs adheres to the
 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google
 API Services User Data Policy</a>, including the Limited Use requirements.
 Ads are served by Google AdMob — an occasional interstitial after solving
-(never during a puzzle, never after the daily) and an optional rewarded ad.
+(never during a puzzle, never after the daily), an optional rewarded ad and a
+banner above the grid while solving (full screen width, height chosen by Google).
 The AdMob SDK processes the device advertising ID, IP address, device
 information and ad-interaction data under
 <a href="https://policies.google.com/privacy">Google's privacy policy</a>;
