@@ -51,7 +51,7 @@ koje podatke aplikacija i sajt obrađuju i zašto.</p>
     Prikazuje ih Googleov AdMob (preko njega i druge reklamne mreže): kratka
     reklama može da se pojavi posle rešene ukrštenice (nikad posle
     dnevne), dok rešavaš iznad mreže može da stoji mala traka sa
-    reklamom, a nagradnu reklamu gledaš samo ako sam izabereš. Detalji su
+    reklamom, a nagradnu reklamu gledaš samo ako je ti izabereš. Detalji su
     u odeljku „Reklame".</li>
   <li><strong>Premium je pretplata preko Google Play-a</strong> (Android)
     <strong>ili App Store-a</strong> (iPhone, iPad; ranije jednokratne
@@ -69,9 +69,9 @@ koje podatke aplikacija i sajt obrađuju i zašto.</p>
   <li><strong>Napredak može da se kopira</strong>, ali samo na mesto koje
     ti izabereš — vidi „Kopija napretka".</li>
   <li><strong>Prijatelji su opcioni.</strong> Ako se takmičiš sa prijateljima
-    ili pošalješ poziv, na naš server idu nadimak koji sam izabereš i
+    ili pošalješ poziv, na naš server idu nadimak koji ti izabereš i
     nedeljni zbir bodova; vide ih tvoji prijatelji, a svi igrači samo ako
-    sam uključiš listu svih igrača. Ko ima tvoj kod, vidi samo nadimak.
+    ti uključiš listu svih igrača. Ko ima tvoj kod, vidi samo nadimak.
     Vidi „Prijatelji i poziv".</li>
   <li><strong>Merimo reklamnu kampanju</strong> (Android, a na iPhone-u i
     iPad-u od verzije posle 0.9.0) preko Googleovog Firebase-a: da li je
@@ -105,8 +105,10 @@ koji obrađuje Google, ne mi:</p>
       Android 13", „iPhone / iOS 26"</td>
       <td>greške koje se javljaju samo na nekim uređajima</td></tr>
   <tr><td>Događaji igre</td><td>„otvorena", „rešena", „upotrebljena pomoć",
-      „ponuda Premium viđena / kupljeno"</td>
-      <td>koje ukrštenice rade, koje su preteške</td></tr>
+      „ponuda Premium viđena / kupljeno", „kopija napravljena / vraćena",
+      otvoreni ekrani i koliko je koji bio otvoren</td>
+      <td>koje ukrštenice rade, koje su preteške; koji delovi aplikacije
+      se koriste</td></tr>
   <tr><td>Vreme rešavanja</td><td><code>6:29</code></td>
       <td>kalibracija težine</td></tr>
   <tr><td>Odakle je instalacija stigla (samo Android)</td><td>kako to javi
@@ -123,7 +125,7 @@ koji obrađuje Google, ne mi:</p>
       razlog greške kako ih javi Google Play i zemlja tvog Google Play
       naloga, npr. „ME" — samo kada Premium ne može da se kupi</td>
       <td>da znamo u kojim zemljama Premium ne može da se kupi</td></tr>
-  <tr><td>Prijave grešaka</td><td>tekst koji sam uneseš, uz reč, opis i
+  <tr><td>Prijave grešaka</td><td>tekst koji ti uneseš, uz reč, opis i
       ukrštenicu</td>
       <td>ispravka pogrešnih opisa (vidi „Prijave grešaka i nagrada")</td></tr>
   <tr><td>Izveštaj o padu aplikacije</td><td>naziv greške i mesto u kodu
@@ -137,7 +139,7 @@ koji obrađuje Google, ne mi:</p>
       <td>nedeljna tabela prijatelja i poziv (vidi „Prijatelji i poziv")</td></tr>
 </table></div>
 <p>Nijedan od ova dva identifikatora ne nosi tvoje ime i nije vezan za tvoj
-Google nalog; telemetrija se ne vezuje za nalog ni kad si prijavljen. Slanje
+Google nalog; telemetrija se ne vezuje za nalog ni posle prijave. Slanje
 ne može da se isključi u aplikaciji; prestaje kad je deinstaliraš. Ne
 prikupljamo lokaciju, kontakte, IMEI, niti bilo šta izvan tabele iznad i
 odeljaka „Prijave grešaka i nagrada", „Prijava Google nalogom", „Prijatelji
@@ -162,8 +164,8 @@ mesečno). Za to na serveru čuvamo:</p>
 </ul>
 <p>Da bi ti pokazala ishod (Opcije → Moje prijave), aplikacija pri pokretanju
 i povratku pita naš server za stanje tvojih prijava: šalje identifikator
-uređaja i ukrštenicu, polje i vreme poslednjih prijava (najviše 50). Ako
-nikad nisi prijavio grešku, ne pita.</p>
+uređaja i ukrštenicu, polje i vreme poslednjih prijava (najviše 50). Bez
+ijedne tvoje prijave greške ne pita.</p>
 
 <h2>Prijava Google nalogom</h2>
 <p>Prijava je <strong>opciona</strong> i uvodi se postepeno: ovaj odeljak
@@ -177,8 +179,8 @@ sajtu. Bez prijave sve radi kao i do sada.</p>
   <li><strong>Šta čuvamo uz nalog.</strong> Napredak u igri (rešene
     ukrštenice, upisana slova u započetim, niz dnevnih, značke), podešavanja
     (pismo, raspored tastature, veličina slova, vibracija, vreme podsetnika),
-    dane bez reklama koje si dobio na poklon ili kao nagradu za prijave grešaka,
-    da li si ocenio aplikaciju, vezu sa tvojim profilom Prijatelja (ako ga
+    dane bez reklama dobijene na poklon ili kao nagradu za prijave grešaka,
+    da li je aplikacija ocenjena, vezu sa tvojim profilom Prijatelja (ako ga
     imaš, vidi „Prijatelji i poziv") i, ako imaš
     Premium, potvrdu kupovine ili pretplate (broj porudžbine, vreme i, kod
     pretplate, do kada važi), koju proveravamo kod Google Play-a; pretplatu
@@ -217,7 +219,7 @@ obavezan.</p>
     jedan ukupan zbir, za prikaz „svih vremena“; uz zbir i bodovi sa svakog
     telefona posebno, pod identifikatorom profila tog telefona), spisak tvojih prijatelja,
     ko te je pozvao, do kada traje „bez reklama" kao nagrada za poziv, da li
-    si uključio listu svih igrača i ko je prijavio tvoj nadimak. Uz to
+    si na listi svih igrača i ko je prijavio tvoj nadimak. Uz to
     čuvamo otisak (SHA-256) identifikatora uređaja, samo da se nagrada za
     poziv dodeli jednom po telefonu i da niko ne pozove sam sebe.</li>
   <li><strong>Profil i nalog.</strong> Ako se prijaviš na nalog, profil
@@ -228,9 +230,9 @@ obavezan.</p>
   <li><strong>Ko šta vidi.</strong> Tvoji prijatelji vide tvoj nadimak (ili
     „Igrač" i tvoj kod, ako nadimka nema), bodove i broj rešenih te nedelje
     i ukupno („svih vremena“).
-    Ko ima tvoj kod — na primer iz linka koji si poslao — od servera može da
+    Ko ima tvoj kod — na primer iz tvog linka — od servera može da
     dobije samo tvoj nadimak. Na <strong>listi svih igrača</strong> si samo
-    ako je sam uključiš (Prijatelji → Svi igrači); tada svi igrači aplikacije
+    ako je ti uključiš (Prijatelji → Svi igrači); tada svi igrači aplikacije
     vide tvoj nadimak i bodove te nedelje i ukupno, a isključivanjem nestaješ
     sa nje.
     Nadimak koji prijave tri igrača tamo se prikazuje kao „Igrač" i kod.</li>
@@ -336,7 +338,7 @@ verzije posle 0.9.0) koriste <strong>Google Analytics za Firebase</strong>.</p>
   <li><strong>Pristanak.</strong> U Evropskom ekonomskom prostoru, Velikoj
     Britaniji i Švajcarskoj Firebase ne šalje ništa dok ne izabereš u
     Googleovoj poruci o pristanku (istoj kao za reklame). Merenje radi samo
-    ako si pristao na čuvanje podataka na uređaju i merenje; reklamni ID i
+    uz tvoj pristanak na čuvanje podataka na uređaju i merenje; reklamni ID i
     podaci za reklame idu samo uz pristanak na reklamne svrhe. Izbor menjaš u
     Opcije → Ostalo → „Pristanak za reklame". Na iPhone-u i iPad-u ta
     poruka stiže pre prve reklame, pa u tim zemljama Firebase do tada ne
@@ -361,7 +363,7 @@ preko App Store-a (odeljak „iPhone i iPad").</p>
     (oznaku kupovine, vreme, plan i da li se pretplata obnavlja), da bi ga
     otključala na uređaju. Bez prijave ta potvrda ostaje na uređaju; po
     njoj „Vrati kupovinu" vraća Premium na novom telefonu sa istim Google
-    Play nalogom. Ako si prijavljen, potvrdu proveravamo kod Google Play-a i
+    Play nalogom. Uz prijavu potvrdu proveravamo kod Google Play-a i
     čuvamo uz nalog (vidi „Prijava Google nalogom").</li>
   <li><strong>U telemetriju idu samo događaji</strong>: da je
     ponuda viđena, da je kupovina pokrenuta i kako se završila (kupljeno,
@@ -400,8 +402,8 @@ Android, uz ove razlike:</p>
     <a href="https://www.apple.com/legal/privacy/">Appleova politika
     privatnosti</a>. Aplikacija od Apple-a dobija potvrdu kupovine (oznaku
     transakcije i vreme, a kod pretplate i plan i do kada važi). Bez
-    prijave potvrda ostaje na uređaju; ako si prijavljen, proveravamo
-    Appleov potpis na njoj i uz nalog čuvamo oznaku transakcije i, kod
+    prijave potvrda ostaje na uređaju; uz prijavu proveravamo Appleov
+    potpis na njoj i uz nalog čuvamo oznaku transakcije i, kod
     pretplate, do kada važi, da Premium važi i na drugim uređajima i na
     sajtu; pri svakoj obnovi aplikacija nam pošalje novu potvrdu. U
     telemetriju idu najviše isti događaji kao na Androidu (odeljak
@@ -473,10 +475,13 @@ nas:</p>
     isključuje se u Podešavanja → Google → Rezervna kopija. Nasumični
     identifikator instalacije je namerno izostavljen iz te kopije, kao i
     prijave grešaka.</li>
-  <li><strong>Datoteka koju sam napraviš.</strong> Podešavanja → „Napravi
-    kopiju" upisuje jednu datoteku sa rešenim ukrštenicama i upisanim
-    slovima, pa je preda sistemskom meniju za deljenje. Kuda ide, biraš ti;
-    nama se ne šalje ništa.</li>
+  <li><strong>Datoteka koju ti napraviš.</strong> U Opcijama aplikacija na tvoj
+    zahtev upisuje jednu datoteku sa rešenim ukrštenicama i upisanim slovima, u
+    fajlove telefona ili preko sistemskog menija za deljenje. Kuda ide, biraš
+    ti, i sadržaj datoteke nam se ne šalje. U telemetriju ide samo trag radnje:
+    da je kopija sačuvana, poslata ili vraćena, da li je uspelo, koliko rešenih
+    ima u njoj, da li je čuvanje ili slanje završeno (ne i gde) i da li postoji
+    prijava na nalog.</li>
 </ul>
 <p>U obe kopije ide samo napredak u igri — nema imena, adrese, kontakata
 ni lokacije, jer ih aplikacija ni nema. Ako se prijaviš Google nalogom,
@@ -547,15 +552,14 @@ svesno lične podatke dece.</p>
 adresu ispod. Pošto ne znamo ko si, uz zahtev nam treba nešto po čemu ćemo
 naći tvoje podatke:</p>
 <ul>
-  <li>ako si prijavio bar jednu grešku: reč i datum jedne prijave (Opcije →
+  <li>ako postoji bar jedna tvoja prijava greške: reč i datum jedne prijave (Opcije →
     Moje prijave) i model telefona;</li>
   <li>ako koristiš Prijatelje: tvoj kod sa ekrana Prijatelji — tada brišemo
     i profil, kod i prijateljstva;</li>
-  <li>ako nemaš ni prijavu ni kod: model telefona i otprilike od kada do kada
-    si igrao. Tada ne možemo uvek pouzdano da izdvojimo samo tvoje podatke,
+  <li>ako nemaš ni prijavu ni kod: model telefona i otprilike period igranja. Tada ne možemo uvek pouzdano da izdvojimo samo tvoje podatke,
     pa ti javimo šta smo našli.</li>
 </ul>
-<p>Nalog (ako si se prijavio, Google ili Apple nalogom) brišeš sam, kako piše
+<p>Nalog (uz prijavu Google ili Apple nalogom) brišeš ti, kako piše
 u odeljku „Prijava Google nalogom", ili nam piši na adresu ispod. Za podatke
 koje obrađuje Google (reklame) važe Googleovi postupci brisanja, na koje ne
 utičemo; reklamni ID brišeš u podešavanjima uređaja.</p>
@@ -569,8 +573,8 @@ naloga i bez reklama; besplatne su tri ukrštenice dnevno, a sa Premiumom
 započete danas zbog dnevne granice, izbor pisma, tvoj odgovor na pitanje o
 kolačićima) čuva se
 samo u tvom pregledaču i nikome se ne šalje, osim ako se prijaviš Google
-nalogom; brišeš ga brisanjem podataka sajta u pregledaču. Ako si stigao
-preko linka prijatelja, sajt sedam dana pamti njegov kod i od našeg servera
+nalogom; brišeš ga brisanjem podataka sajta u pregledaču. Ako je poseta
+stigla preko linka prijatelja, sajt sedam dana pamti njegov kod i od našeg servera
 dobija samo njegov nadimak (vidi „Prijatelji i poziv").</p>
 <p><strong>Merenje poseta.</strong> Koristimo PostHog (serveri u EU),
 <strong>bez kolačića</strong> i bez ičega upisanog u tvoj pregledač.
@@ -672,7 +676,7 @@ piše u odeljcima iznad; ovde je ono što GDPR traži dodatno.</p>
   <li><strong>Zakonska obaveza (tačka c):</strong> kad podatke moramo da
     damo organima vlasti.</li>
 </ul>
-<p>Podatke nisi dužan da nam daš, ni po zakonu ni po ugovoru. Bez naloga
+<p>Podatke nemaš obavezu da nam daš, ni po zakonu ni po ugovoru. Bez naloga
 aplikacija radi u celosti, a bez pristanka vidiš neprilagođene
 reklame.</p>
 <h3>Tvoja prava (čl. 15–21 GDPR)</h3>
