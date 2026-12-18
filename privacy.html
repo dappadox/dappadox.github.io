@@ -68,11 +68,13 @@ koje podatke aplikacija i sajt obrađuju i zašto.</p>
     podaci idu".</li>
   <li><strong>Napredak može da se kopira</strong>, ali samo na mesto koje
     ti izabereš — vidi „Kopija napretka".</li>
-  <li><strong>Prijatelji su opcioni.</strong> Ako se takmičiš sa prijateljima
-    ili pošalješ poziv, na naš server idu nadimak koji ti izabereš i
-    nedeljni zbir bodova; vide ih tvoji prijatelji, a svi igrači samo ako
-    ti uključiš listu svih igrača. Ko ima tvoj kod, vidi samo nadimak.
-    Vidi „Prijatelji i poziv".</li>
+  <li><strong>Prijatelji i nedeljna liga.</strong> Za tabelu prijatelja,
+    poziv i nedeljnu ligu na naš server idu nadimak koji ti izabereš (nije
+    obavezan) i nedeljni zbir bodova. Vide ih tvoji prijatelji, a ostali
+    igrači samo ako ti uključiš listu svih igrača, odnosno, od pokretanja
+    nedeljne lige, dok to ne isključiš (Opcije → „Prikaži me drugim
+    igračima"). Ko ima tvoj kod, vidi samo nadimak. Vidi „Prijatelji i
+    poziv" i „Nedeljna liga".</li>
   <li><strong>Merimo reklamnu kampanju</strong> (Android, a na iPhone-u i
     iPad-u od verzije posle 0.9.0) preko Googleovog Firebase-a: da li je
     igrač iz kampanje počeo i rešio ukrštenicu, kupio Premium i koliko su
@@ -234,9 +236,10 @@ obavezan.</p>
     i ukupno („svih vremena“).
     Ko ima tvoj kod — na primer iz tvog linka — od servera može da
     dobije samo tvoj nadimak. Na <strong>listi svih igrača</strong> si samo
-    ako je ti uključiš (Prijatelji → Svi igrači); tada svi igrači aplikacije
-    vide tvoj nadimak i bodove te nedelje i ukupno, a isključivanjem nestaješ
-    sa nje.
+    ako je ti uključiš (Prijatelji → Svi igrači), a od pokretanja nedeljne
+    lige, u verziji aplikacije i na sajtu koji je imaju, dok to ne isključiš
+    (vidi „Nedeljna liga"); tada svi igrači vide tvoj nadimak i bodove te
+    nedelje i ukupno, a isključivanjem nestaješ sa nje.
     Nadimak koji prijave tri igrača tamo se prikazuje kao „Igrač" i kod.</li>
   <li><strong>Link koji šalješ.</strong> Kad podeliš rezultat, link nosi tvoj
     kod (<code>od=…</code>), da primalac vidi ko ga izaziva i da posle
@@ -250,6 +253,42 @@ obavezan.</p>
     red. Brisanjem naloga u aplikaciji briše se i profil prijatelja; bez
     naloga piši nam na adresu ispod (uz kod iz ekrana Prijatelji), pa
     brišemo profil, kod i sva prijateljstva.</li>
+</ul>
+
+<h2 id="liga">Nedeljna liga</h2>
+<p>Ovaj odeljak važi od pokretanja nedeljne lige, u verziji aplikacije koja
+je ima i na sajtu. Liga je takmičenje u bodovima nedelje, u grupama do 20
+igrača; na kraju nedelje najbolji iz grupe idu u višu ligu, a poslednji u
+nižu.</p>
+<ul>
+  <li><strong>Ko te vidi.</strong> Posle prve rešene ukrštenice u nedelji
+    ulaziš u grupu. Igrači iz tvoje grupe vide tvoj nadimak (ili „Igrač" i
+    tvoj kod), bodove te nedelje i mesto u tabeli, a tada si i na listi svih
+    igrača (vidi „Prijatelji i poziv"). To je uključeno samo od sebe;
+    isključuješ ga u Opcijama, prekidačem „Prikaži me drugim igračima" (na
+    sajtu pod „Liga"). Isključen nisi ni u ligi ni na listi svih igrača, a
+    prijatelji te i dalje vide u svojoj tabeli.</li>
+  <li><strong>Šta čuvamo.</strong> Uz profil Prijatelja: u kojoj si ligi i
+    grupi, kad si ušao u nju, ishod prošle nedelje (gore, ostaje ili dole),
+    da li tvoja verzija ima ligu i da li si se isključio. Za svaku nedelju
+    red tabele: liga, grupa, bodovi i broj rešenih te nedelje, nadimak (ili
+    „Igrač" i kod), kod i vreme ulaska.</li>
+  <li><strong>Na sajtu.</strong> Liga radi i bez prijave: pri prvoj rešenoj
+    ukrštenici sajt na našem serveru napravi profil, a u tvom pregledaču
+    čuva njegov identifikator, tajni ključ, kod, nadimak, izbor prikazivanja,
+    brojač bodova ove nedelje i poslednju tabelu grupe; bodove i broj rešenih te nedelje šalje
+    serveru. Ako se prijaviš Google nalogom, taj profil se veže za nalog ili
+    spaja sa profilom naloga.</li>
+  <li><strong>Obaveštenje.</strong> Android aplikacija u 20 h može da te
+    podseti na ligu; obaveštenje sastavlja telefon iz podataka lige koje već
+    ima.</li>
+  <li><strong>Zašto.</strong> Samo za ligu i njene tabele. Ne koristimo ih za
+    reklame, ne prodajemo ih i ne delimo ih ni sa kim.</li>
+  <li><strong>Gde i koliko dugo.</strong> Na istom serveru kao Prijatelji
+    (Google Cloud, Belgija), šifrovano u prenosu. Redovi tabele čuvaju se
+    za poslednjih osam nedelja tvog profila, a stariji se brišu.
+    Isključivanjem se brišu tvoji redovi ove i prošle nedelje, a brisanjem
+    profila (vidi „Prijatelji i poziv") svi.</li>
 </ul>
 
 <h2>Reklame</h2>
@@ -530,9 +569,11 @@ svesno lične podatke dece.</p>
     Pretplata kupljena na sajtu se brisanjem naloga odmah otkazuje.</li>
   <li><strong>Prijatelji:</strong> bodovi za poslednjih osam nedelja i ukupan
     zbir starijih; profil dok ga ne obrišeš ili ne zatražiš brisanje. Nedeljna
-    lista svih igrača (samo ako si se u nju uključio: nadimak, kod i bodovi te
-    nedelje) čuva se 13 meseci, a lista „svih vremena“ (nadimak, kod i ukupni
-    bodovi) dok je ne isključiš ili ne obrišeš profil.</li>
+    lista svih igrača (samo ako si na njoj, vidi „Prijatelji i poziv": nadimak,
+    kod i bodovi te nedelje) čuva se 13 meseci, a lista „svih vremena“
+    (nadimak, kod i ukupni bodovi) dok je ne isključiš ili ne obrišeš profil.
+    Redovi nedeljne lige: za poslednjih osam nedelja (vidi „Nedeljna
+    liga").</li>
   <li><strong>Zapisi rada servera</strong> (Google Cloud; uz svaki zahtev i
     IP adresa): 30 dana.</li>
   <li><strong>Radne kopije</strong> telemetrije i prijava grešaka (odeljak
@@ -575,7 +616,8 @@ naloga i bez reklama; besplatne su tri ukrštenice dnevno, a sa Premiumom
 započete danas zbog dnevne granice, izbor pisma, tvoj odgovor na pitanje o
 kolačićima) čuva se
 samo u tvom pregledaču i nikome se ne šalje, osim ako se prijaviš Google
-nalogom; brišeš ga brisanjem podataka sajta u pregledaču. Ako je poseta
+nalogom i osim bodova za nedeljnu ligu (vidi „Nedeljna liga"); brišeš ga
+brisanjem podataka sajta u pregledaču. Ako je poseta
 stigla preko linka prijatelja, sajt sedam dana pamti njegov kod i od našeg servera
 dobija samo njegov nadimak (vidi „Prijatelji i poziv").</p>
 <p><strong>Merenje poseta.</strong> Koristimo PostHog (serveri u EU),
@@ -665,7 +707,7 @@ piše u odeljcima iznad; ovde je ono što GDPR traži dodatno.</p>
     → „Pristanak za reklame"), u podešavanjima praćenja na iPhone-u i
     iPad-u i linkom „Kolačići" na sajtu.</li>
   <li><strong>Ugovor (tačka b):</strong> nalog i isti napredak na više
-    uređaja, Prijatelji i nedeljna tabela, Premium (provera kupovine ili
+    uređaja, Prijatelji, nedeljna tabela i nedeljna liga, Premium (provera kupovine ili
     pretplate kod Google Play-a ili Apple-a, i kupovina na sajtu preko
     Stripe-a ili Paddle-a) i nagrade za prijave i pozive.</li>
   <li><strong>Legitimni interes (tačka f):</strong> telemetrija, prijave
