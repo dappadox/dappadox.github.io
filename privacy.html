@@ -649,6 +649,8 @@ Na pojedinim stranama (na primer na stranama ukrštenica) beleži se i gde
 klikneš ili dodirneš stranu i, na računaru, gde se zaustavi pokazivač
 miša: samo kao tačke na strani, bez teksta, bez onoga što kucaš i bez
 sadržaja polja. Od tih tačaka PostHog pravi toplotnu mapu strane.
+Kad nešto na strani otkaže, beleži se greška: njen tekst, mesto u kodu
+sajta i adresa strane, da bismo je popravili.
 Posetioci se razlikuju samo u okviru jednog dana, po anonimnom zbiru koji
 PostHog računa iz datuma, IP adrese i pregledača; IP adresa se ne čuva.
 Sajt ne prikazuje reklame.</p>
@@ -871,7 +873,8 @@ your Friends code, or your phone model and when you played, since we do not
 know who you are). On the website, puzzle progress
 stays in your browser unless you sign in, and visits are measured with
 PostHog (EU) in cookieless mode — no cookies or browser storage, a daily
-anonymous hash instead of an identifier, IP addresses not stored. Google
+anonymous hash instead of an identifier, IP addresses not stored; errors on
+a page are recorded with their text, place in our code and page address. Google
 Analytics (with cookies) is loaded only if you accept it in the consent
 prompt on the site; if you decline, it is not loaded at all. Your choice is
 stored in your browser and can be changed via the "Kolačići" link at the
