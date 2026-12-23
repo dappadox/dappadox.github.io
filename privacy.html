@@ -73,7 +73,8 @@ koje podatke aplikacija i sajt obrađuju i zašto.</p>
     obavezan) i nedeljni zbir bodova. Vide ih tvoji prijatelji, a ostali
     igrači samo ako ti uključiš listu svih igrača, odnosno, od pokretanja
     nedeljne lige, dok to ne isključiš (Opcije → „Prikaži me drugim
-    igračima"). Ko ima tvoj kod, vidi samo nadimak. Vidi „Prijatelji i
+    igračima"). Dok te drugi igrači vide, mogu da vide i tvoj nivo i ukupne
+    bodove i da ti pošalju zahtev za prijateljstvo. Vidi „Prijatelji i
     poziv" i „Nedeljna liga".</li>
   <li><strong>Merimo reklamnu kampanju</strong> (Android, a na iPhone-u i
     iPad-u od verzije posle 0.9.0) preko Googleovog Firebase-a: da li je
@@ -226,6 +227,7 @@ obavezan.</p>
     telefona posebno, pod identifikatorom profila tog telefona), ukupan zbir
     bodova i broj svih rešenih ukrštenica od prve, koje aplikacija i sajt šalju
     za prikaz „svih vremena“ (i to za svaki telefon posebno), spisak tvojih prijatelja,
+    zahteve za prijateljstvo (kome si ih poslao, od koga su stigli i kada, i koje si odbio),
     ko te je pozvao, do kada traje „bez reklama" kao nagrada za poziv, da li
     si na listi svih igrača i ko je prijavio tvoj nadimak. Uz to
     čuvamo otisak (SHA-256) identifikatora uređaja, samo da se nagrada za
@@ -238,13 +240,18 @@ obavezan.</p>
   <li><strong>Ko šta vidi.</strong> Tvoji prijatelji vide tvoj nadimak (ili
     „Igrač" i tvoj kod, ako nadimka nema), bodove i broj rešenih te nedelje
     i ukupno („svih vremena“).
-    Ko ima tvoj kod — na primer iz tvog linka — od servera može da
-    dobije samo tvoj nadimak. Na <strong>listi svih igrača</strong> si samo
+    Ko ima tvoj kod — na primer iz tvog linka ili iz tabele lige — od servera može da
+    dobije tvoj nadimak, a dok te drugi igrači vide, i bodove te nedelje i ukupno,
+    iz kojih se računa tvoj nivo. Na <strong>listi svih igrača</strong> si samo
     ako je ti uključiš (Prijatelji → Svi igrači), a od pokretanja nedeljne
     lige, u svakoj verziji aplikacije i na sajtu, dok to ne isključiš
     (vidi „Nedeljna liga"); tada svi igrači vide tvoj nadimak i bodove te
     nedelje i ukupno, a isključivanjem nestaješ sa nje.
     Nadimak koji prijave tri igrača tamo se prikazuje kao „Igrač" i kod.</li>
+  <li><strong>Zahtev za prijateljstvo.</strong> Važi od verzije aplikacije koja ga ima,
+    a na sajtu čim se pojavi. Dok te drugi igrači vide, mogu da ti pošalju zahtev; tada vidiš njihov
+    nadimak i nivo. Prijatelji postajete tek kad prihvatiš. Ako odbiješ, pošiljaocu to ne
+    javljamo. Kad isključiš prikazivanje, zahtevi na čekanju se brišu i nove ne možeš da dobiješ.</li>
   <li><strong>Link koji šalješ.</strong> Kad podeliš rezultat, link nosi tvoj
     kod (<code>od=…</code>), da primalac vidi ko ga izaziva i da posle
     instalacije postanete prijatelji. Sajt kod pamti u primaočevom pregledaču
@@ -267,7 +274,7 @@ nižu.</p>
 <ul>
   <li><strong>Ko te vidi.</strong> Posle prve rešene ukrštenice u nedelji
     ulaziš u grupu. Igrači iz tvoje grupe vide tvoj nadimak (ili „Igrač" i
-    tvoj kod), bodove te nedelje i mesto u tabeli, a tada si i na listi svih
+    tvoj kod), bodove te nedelje i mesto u tabeli, a u novijoj verziji i tvoj nivo i ukupne bodove; tada si i na listi svih
     igrača (vidi „Prijatelji i poziv"). To je uključeno samo od sebe;
     isključuješ ga u Opcijama, prekidačem „Prikaži me drugim igračima" (na
     sajtu pod „Liga"). I u starijoj verziji aplikacije, koja ligu ne
@@ -277,7 +284,7 @@ nižu.</p>
     vide u svojoj tabeli.</li>
   <li><strong>Šta čuvamo.</strong> Uz profil Prijatelja: u kojoj si ligi i
     grupi, kad si ušao u nju, ishod prošle nedelje (gore, ostaje ili dole),
-    da li tvoja verzija ima ligu i da li si se isključio. Za svaku nedelju
+    da li tvoja verzija ima ligu i zahteve za prijateljstvo i da li si se isključio. Za svaku nedelju
     red tabele: liga, grupa, bodovi i broj rešenih te nedelje, nadimak (ili
     „Igrač" i kod), kod i vreme ulaska.</li>
   <li><strong>Na sajtu.</strong> Liga radi i bez prijave: pri prvoj rešenoj
@@ -577,7 +584,8 @@ svesno lične podatke dece.</p>
     (za oporavak posle kvara) obrisani podaci ostaju još najviše 7 dana.
     Pretplata kupljena na sajtu se brisanjem naloga odmah otkazuje.</li>
   <li><strong>Prijatelji:</strong> bodovi za poslednjih osam nedelja i ukupan
-    zbir starijih, a za svaki telefon samo poslednji poslati ukupan zbir; profil dok ga ne obrišeš ili ne zatražiš brisanje. Nedeljna
+    zbir starijih, a za svaki telefon samo poslednji poslati ukupan zbir; profil dok ga ne obrišeš ili ne zatražiš brisanje. Zahtev za
+    prijateljstvo važi 30 dana i posle toga ga niko ne vidi, a podatak o njemu i o tome koga si odbio čuva se najduže koliko i profil. Nedeljna
     lista svih igrača (samo ako si na njoj, vidi „Prijatelji i poziv": nadimak,
     kod i bodovi te nedelje) čuva se 13 meseci, a lista „svih vremena“
     (nadimak, kod i ukupni bodovi) dok je ne isključiš ili ne obrišeš profil.
@@ -643,7 +651,8 @@ o bodovanju, nivou ili o tome ko šta vidi, otvorena strana Značke, dodir na
 „Sledeći propušteni dan", dostignuta dnevna granica
 od tri ukrštenice i prikazana ponuda aplikacije posle nje (i da li je uz
 nju ponuđen Premium na sajtu, sa vremenom odgovora našeg servera), klik na link
-aplikacije, deljenje i dolazak preko podeljene poruke, prikazan poziv za prijatelja,
+aplikacije, deljenje i dolazak preko podeljene poruke, prikazan poziv za prijatelja, otvoren profil drugog igrača i poslat, povučen,
+prihvaćen ili odbijen zahtev za prijateljstvo (bez nadimka i koda),
 prijava (i greška pri njoj), odjava i brisanje naloga, odgovor na pitanje o
 kolačićima, i kod Premiuma na sajtu: prikazana ponuda i dodir na nju, otvorena ponuda, izabrana
 zemlja, pokrenuto, prekinuto, neuspelo i završeno plaćanje (i vrsta greške), otvoreno
