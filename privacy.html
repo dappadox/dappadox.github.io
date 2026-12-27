@@ -29,7 +29,7 @@
 <main>
   <div class="glyph"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <h1>Politika privatnosti — Ukrštenica</h1>
-<p class="meta">Poslednja izmena: 26. decembar 2026.</p>
+<p class="meta">Poslednja izmena: 27. decembar 2026.</p>
 
 <p>Aplikaciju <strong>Ukrštenica</strong> — u Google Play prodavnici i u
 App Store-u navedenu kao <strong>„Ukrštene reči: Skandinavka"</strong>, paket
@@ -97,7 +97,7 @@ koji obrađuje Google, ne mi:</p>
       na iPhone-u i iPad-u isti nasumični broj kao identifikator
       instalacije</td>
       <td>razlikovanje uređaja bez otkrivanja ko si; na Androidu vraćanje
-      rešenih ukrštenica posle ponovne instalacije; nagrada za prijavu (vidi
+      rešenih ukrštenica i profila Prijatelja posle ponovne instalacije; nagrada za prijavu (vidi
       „Prijave grešaka i nagrada")</td></tr>
   <tr><td>Nasumični identifikator instalacije</td><td><code>a3f9…</code>, nov
       pri svakoj instalaciji</td>
@@ -231,12 +231,20 @@ obavezan.</p>
     zahteve za prijateljstvo (kome si ih poslao, od koga su stigli i kada, i koje si odbio),
     ko te je pozvao, do kada traje „bez reklama" kao nagrada za poziv, da li
     si na listi svih igrača i ko je prijavio tvoj nadimak. Uz to
-    čuvamo otisak (SHA-256) identifikatora uređaja, samo da se nagrada za
-    poziv dodeli jednom po telefonu i da niko ne pozove sam sebe.</li>
+    čuvamo otisak (SHA-256) identifikatora uređaja, da se nagrada za
+    poziv dodeli jednom po telefonu, da niko ne pozove sam sebe i da se na
+    Androidu posle ponovne instalacije vrati isti profil.</li>
+  <li><strong>Ponovna instalacija i nov telefon.</strong> Kad aplikaciju
+    ponovo instaliraš na istom Android telefonu, po tom otisku ti vraćamo
+    raniji profil: kod, nadimak, prijatelje i bodove. Profil
+    vezan za nalog vraća se prijavom. Od verzije posle 0.9.7 Androidova
+    rezervna kopija nosi i tajni ključ profila, pa se isti profil vraća i na
+    novom telefonu na koji preneseš kopiju.</li>
   <li><strong>Profil i nalog.</strong> Ako se prijaviš na nalog, profil
     Prijatelja se veže za nalog, pa na novom telefonu posle prijave dobijaš
     isti profil, nadimak i prijatelje. Profil sa drugog telefona se tada spaja
-    u taj jedan; na mestu starog ostaje samo oznaka da je spojen, da bi se
+    u taj jedan; na mestu starog ostaje samo oznaka da je spojen, sa
+    njegovim kodom i otiscima ključa i uređaja, da bi se
     telefon koji ga još koristi javljao pod pravim profilom.</li>
   <li><strong>Ko šta vidi.</strong> Tvoji prijatelji vide tvoj nadimak (ili
     „Igrač" i tvoj kod, ako nadimka nema), bodove i broj rešenih te nedelje
@@ -533,7 +541,9 @@ nas:</p>
     Google Drive, u deo vezan za tvoj nalog. Time upravlja Google, ne mi;
     isključuje se u Podešavanja → Google → Rezervna kopija. Nasumični
     identifikator instalacije je namerno izostavljen iz te kopije, kao i
-    prijave grešaka.</li>
+    prijave grešaka. Od verzije posle 0.9.7 u njoj je i tajni ključ tvog
+    profila Prijatelja (vidi „Prijatelji i poziv"), da bi se na novom telefonu
+    vratio isti profil; u datoteci iz sledeće tačke ga nema.</li>
   <li><strong>Datoteka koju ti napraviš.</strong> U Opcijama aplikacija na tvoj
     zahtev upisuje jednu datoteku sa rešenim ukrštenicama i upisanim slovima, u
     fajlove telefona ili preko sistemskog menija za deljenje. Kuda ide, biraš
@@ -542,14 +552,15 @@ nas:</p>
     ima u njoj, da li je čuvanje ili slanje završeno (ne i gde) i da li postoji
     prijava na nalog.</li>
 </ul>
-<p>U obe kopije ide samo napredak u igri — nema imena, adrese, kontakata
+<p>Osim tog ključa, u obe kopije ide samo napredak u igri — nema imena, adrese, kontakata
 ni lokacije, jer ih aplikacija ni nema. Ako se prijaviš Google nalogom,
 napredak se čuva i uz nalog, kako piše u odeljku „Prijava Google
 nalogom".</p>
 <p>Nezavisno od kopija, rešene ukrštenice stižu nam kao događaji telemetrije
 (tabela gore). Zato na Androidu aplikacija posle ponovne instalacije od
 servera, po identifikatoru uređaja, dobija spisak rešenih ukrštenica i vraća
-ih; upisana slova u započetim se tako ne vraćaju.</p>
+ih; upisana slova u započetim se tako ne vraćaju. Isto važi za profil
+Prijatelja koji nije vezan za nalog.</p>
 
 <h2>Nove ukrštenice i ispravke</h2>
 <p>Aplikacija nove ukrštenice i ispravljene opise preuzima sa sajta
@@ -814,7 +825,7 @@ pseudonymous technical telemetry over HTTPS to our server in the EU (Google
 Cloud, Belgium; app versions before 0.8.87 on Android and up to 0.8.99 on
 iOS send it to our earlier Google Apps Script endpoint): a device identifier
 (Android ID on Android, which survives reinstalls and is used to restore
-solved puzzles after a reinstall; a random install id on iOS), a random
+solved puzzles and the friends profile after a reinstall; a random install id on iOS), a random
 install id, app version, device model and OS version, gameplay events,
 solve times, the install source reported by Google Play (including only
 whether the install came from a Google ad), ad-load failure
