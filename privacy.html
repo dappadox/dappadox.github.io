@@ -151,7 +151,7 @@ Google nalog; telemetrija se ne vezuje za nalog ni posle prijave. Slanje
 ne može da se isključi u aplikaciji; prestaje kad je deinstaliraš. Ne
 prikupljamo lokaciju, kontakte, IMEI, niti bilo šta izvan tabele iznad i
 odeljaka „Prijave grešaka i nagrada", „Prijava Google nalogom", „Prijatelji
-i poziv" i „Merenje reklamne kampanje".</p>
+i poziv", „Merenje reklamne kampanje" i „Premium kupovina".</p>
 
 <h2 id="prijave">Prijave grešaka i nagrada</h2>
 <p>Pogrešan opis prijavljuješ u samoj ukrštenici. Prijava nosi tekst koji
@@ -441,10 +441,18 @@ preko App Store-a (odeljak „iPhone i iPad").</p>
   <li><strong>Aplikacija od Google Play-a dobija samo potvrdu</strong> da je
     Premium kupljen, odnosno da je pretplata aktivna, na tvom Google nalogu
     (oznaku kupovine, vreme, plan i da li se pretplata obnavlja), da bi ga
-    otključala na uređaju. Bez prijave ta potvrda ostaje na uređaju; po
-    njoj „Vrati kupovinu" vraća Premium na novom telefonu sa istim Google
-    Play nalogom. Uz prijavu potvrdu proveravamo kod Google Play-a i
+    otključala na uređaju. Po njoj „Vrati kupovinu" vraća Premium na novom
+    telefonu sa istim Google Play nalogom. Uz prijavu potvrdu proveravamo kod Google Play-a i
     čuvamo uz nalog (vidi „Prijava Google nalogom").</li>
+  <li><strong>Kako se završila proba.</strong> Novije verzije aplikacije za
+    pretplatu (samo Android) šalju našem serveru oznaku kupovine, uz identifikator
+    uređaja i instalacije, i bez prijave.
+    Po oznaci kupovine server pita Google Play da li je proba naplaćena
+    ili otkazana, pa nam pošalje kratak mejl: ishod, plan i datumi, zemlja
+    naplate i, ako si otkazao, razlog koji si izabrao ili napisao Google-u.
+    Identifikatore uz nju ne čuvamo (služe samo da prepoznamo svoje telefone), a
+    oznaku kupovine brišemo čim se ishod zna, a kad probe nije bilo odmah (vidi
+    „Čuvanje i brisanje podataka"). Ime, adresu i podatke o plaćanju od Google-a ne tražimo.</li>
   <li><strong>U telemetriju idu samo događaji</strong>: da je
     ponuda viđena, da je kupovina pokrenuta i kako se završila (kupljeno,
     otkazano, greška), a kod pretplate i plan (mesečni ili godišnji), da li
@@ -609,6 +617,10 @@ svesno lične podatke dece.</p>
   <li><strong>Mejl o kupovini Premiuma</strong> ostaje u našem sandučetu dok
     nam treba za pregled kupovina; u njemu nema oznake po kojoj bismo znali čiji
     je.</li>
+  <li><strong>Ishod probe Premiuma:</strong> oznaku kupovine dok se ne zna
+    ishod, najduže 70 dana. Posle toga 13 meseci ostaju ishod (ili da probe nije
+    bilo), plan, zemlja naplate i datumi, uz otisak oznake (SHA-256), da istu
+    kupovinu ne proveravamo ponovo.</li>
   <li><strong>Prijave grešaka:</strong> tekst prijave, ukrštenicu i polje
     čuvamo dok je ta ukrštenica u igri; identifikatore uređaja i
     instalacije i vrstu uređaja iz prijave brišemo posle 13 meseci.</li>
