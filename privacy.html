@@ -106,7 +106,8 @@ koji obrađuje Google, ne mi:</p>
       <td>praćenje grešaka po verziji</td></tr>
   <tr><td>Vrsta uređaja i verzija sistema</td><td>„Samsung SM-A515F /
       Android 13", „iPhone / iOS 26"</td>
-      <td>greške koje se javljaju samo na nekim uređajima</td></tr>
+      <td>greške koje se javljaju samo na nekim uređajima; na kojim se
+      uređajima kupuje Premium</td></tr>
   <tr><td>Događaji igre</td><td>„otvorena", „rešena", „upotrebljena pomoć",
       „ponuda slova uz reklamu viđena / prihvaćena / zatvorena",
       „ponuda Premium viđena / kupljeno", „odgovor na pitanje posle ponude
@@ -449,6 +450,11 @@ preko App Store-a (odeljak „iPhone i iPad").</p>
     otkazano, greška), a kod pretplate i plan (mesečni ili godišnji), da li
     je počela proba i promene stanja (proba prošla, otkaz, istek) — bez
     iznosa, bez oznake kupovine i bez ikakvih podataka o plaćanju.</li>
+  <li><strong>Kad kupiš Premium ili počneš probu</strong>, naš server nam
+    pošalje kratak mejl sa podacima iz telemetrije: plan i vreme, vrsta
+    uređaja, odakle je aplikacija instalirana (samo Android) i kada si počeo da igraš,
+    koliko si pre toga rešio i otkrio slova i sa kog ekrana si došao. U
+    njemu nema imena, adrese ni oznake uređaja.</li>
   <li><strong>Povraćaj novca</strong> ide po pravilima Google Play-a
     (<a href="https://support.google.com/googleplay/answer/2479637">support.google.com/googleplay/answer/2479637</a>);
     posle povraćaja Premium se gasi.</li>
@@ -515,6 +521,8 @@ obrađuju ih:</p>
 <ul>
   <li><strong>Google Cloud</strong> (Google) — naš server i baza u Belgiji, i
     raniji server (Google Apps Script) za starije verzije;</li>
+  <li><strong>Gmail</strong> (Google) — naše sanduče, u koje stiže kratak mejl
+    o kupovini Premiuma (odeljak „Premium kupovina");</li>
   <li><strong>GitHub</strong> (Microsoft, SAD) — svakog dana kopiju događaja
     i prijava grešaka prebacujemo u naš privatni (nejavni) repozitorijum na
     GitHub-u, gde je obrađujemo;</li>
@@ -598,6 +606,9 @@ svesno lične podatke dece.</p>
     pa se brišu. Ostaju samo zbirni brojevi bez identifikatora uređaja (na
     primer koliko je puta neka ukrštenica rešena). Na tvoj zahtev brišemo ih
     i ranije.</li>
+  <li><strong>Mejl o kupovini Premiuma</strong> ostaje u našem sandučetu dok
+    nam treba za pregled kupovina; u njemu nema oznake po kojoj bismo znali čiji
+    je.</li>
   <li><strong>Prijave grešaka:</strong> tekst prijave, ukrštenicu i polje
     čuvamo dok je ta ukrštenica u igri; identifikatore uređaja i
     instalacije i vrstu uređaja iz prijave brišemo posle 13 meseci.</li>
